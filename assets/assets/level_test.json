@@ -1,0 +1,599 @@
+{
+ "sections": [
+  {
+   "id": "vocab",
+   "title": "Vocabulaire",
+   "minutes": 5,
+   "instruction": "Choisis le sens du mot.",
+   "questions": [
+    {
+     "question": "jabłko",
+     "answer": "la pomme",
+     "wrong": [
+      "la poire",
+      "l'orange",
+      "la fraise"
+     ],
+     "why": "Jabłko = la pomme.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "wczoraj",
+     "answer": "hier",
+     "wrong": [
+      "demain",
+      "aujourd'hui",
+      "ce soir"
+     ],
+     "why": "Wczoraj = hier, jutro = demain, dzisiaj = aujourd'hui.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "sklep",
+     "answer": "le magasin",
+     "wrong": [
+      "le sommeil",
+      "la soupe",
+      "le marché"
+     ],
+     "why": "Sklep = le magasin, targ = le marché.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "drogi",
+     "answer": "cher",
+     "wrong": [
+      "bon marché",
+      "grand",
+      "loin"
+     ],
+     "why": "Drogi = cher. Son contraire : tani.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "spotkanie",
+     "answer": "la réunion, le rendez-vous",
+     "wrong": [
+      "l'appartement",
+      "le billet",
+      "l'adresse"
+     ],
+     "why": "Spotkać się = se retrouver.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "wygodny",
+     "answer": "confortable",
+     "wrong": [
+      "fatigué",
+      "pressé",
+      "difficile"
+     ],
+     "why": "Wygodny = confortable, pratique.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "dywan",
+     "answer": "le tapis",
+     "wrong": [
+      "le divan",
+      "le canapé",
+      "le bureau"
+     ],
+     "why": "Faux ami : le canapé se dit kanapa.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "rozwój",
+     "answer": "le développement",
+     "wrong": [
+      "la sortie",
+      "l'examen",
+      "l'exemple"
+     ],
+     "why": "Rozwijać = développer.",
+     "level": 3,
+     "passage": null
+    },
+    {
+     "question": "zapomnieć",
+     "answer": "oublier",
+     "wrong": [
+      "se souvenir",
+      "promettre",
+      "pardonner"
+     ],
+     "why": "Zapomnieć = oublier, pamiętać = se souvenir.",
+     "level": 3,
+     "passage": null
+    },
+    {
+     "question": "udało mi się",
+     "answer": "j'ai réussi",
+     "wrong": [
+      "j'ai essayé",
+      "j'ai abandonné",
+      "j'ai oublié"
+     ],
+     "why": "Udało mi się = ça m'a réussi, j'y suis arrivé.",
+     "level": 3,
+     "passage": null
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "title": "Grammaire",
+   "minutes": 8,
+   "instruction": "Choisis la forme qui complète la phrase.",
+   "questions": [
+    {
+     "question": "Mój brat ___ lekarzem.",
+     "answer": "jest",
+     "wrong": [
+      "ma",
+      "są",
+      "jestem"
+     ],
+     "why": "Być, 3e personne : jest.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "Mieszkam w ___.",
+     "answer": "Warszawie",
+     "wrong": [
+      "Warszawa",
+      "Warszawę",
+      "Warszawy"
+     ],
+     "why": "W + locatif : Warszawie.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "Poproszę ___.",
+     "answer": "kawę",
+     "wrong": [
+      "kawa",
+      "kawy",
+      "kawą"
+     ],
+     "why": "Après poproszę : accusatif.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "Ja ___ dwadzieścia lat.",
+     "answer": "mam",
+     "wrong": [
+      "jestem",
+      "mają",
+      "ma"
+     ],
+     "why": "L'âge avec mieć.",
+     "level": 1,
+     "passage": null
+    },
+    {
+     "question": "Nie mam ___.",
+     "answer": "samochodu",
+     "wrong": [
+      "samochód",
+      "samochodem",
+      "samochodzie"
+     ],
+     "why": "Après la négation : génitif.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "Wczoraj (Anna) ___ w kinie.",
+     "answer": "była",
+     "wrong": [
+      "był",
+      "byłam",
+      "jest"
+     ],
+     "why": "Une femme, 3e personne : była.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "Jadę do pracy ___.",
+     "answer": "autobusem",
+     "wrong": [
+      "autobus",
+      "autobusu",
+      "autobusie"
+     ],
+     "why": "Le moyen de transport : instrumental.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "Mam pięć ___.",
+     "answer": "kotów",
+     "wrong": [
+      "koty",
+      "kot",
+      "kotami"
+     ],
+     "why": "À partir de 5 : génitif pluriel.",
+     "level": 2,
+     "passage": null
+    },
+    {
+     "question": "Gdybym miał czas, ___ do Krakowa.",
+     "answer": "pojechałbym",
+     "wrong": [
+      "pojadę",
+      "jechałem",
+      "pojechać"
+     ],
+     "why": "Hypothèse : conditionnel en -bym.",
+     "level": 3,
+     "passage": null
+    },
+    {
+     "question": "Piotr kocha ___ żonę.",
+     "answer": "swoją",
+     "wrong": [
+      "jego",
+      "jej",
+      "moją"
+     ],
+     "why": "Le possesseur est le sujet : swój.",
+     "level": 3,
+     "passage": null
+    },
+    {
+     "question": "Jutro ___ ten raport. (je le finirai)",
+     "answer": "skończę",
+     "wrong": [
+      "kończę",
+      "skończyłem",
+      "kończyłem"
+     ],
+     "why": "Perfectif au présent = futur.",
+     "level": 3,
+     "passage": null
+    },
+    {
+     "question": "Myślę ___ tobie.",
+     "answer": "o",
+     "wrong": [
+      "na",
+      "do",
+      "z"
+     ],
+     "why": "Myśleć o + locatif.",
+     "level": 3,
+     "passage": null
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "title": "Compréhension écrite",
+   "minutes": 8,
+   "instruction": "Lis le texte, puis réponds.",
+   "questions": [
+    {
+     "question": "Gdzie pracuje Pierre?",
+     "answer": "W hotelu.",
+     "wrong": [
+      "W szkole.",
+      "W restauracji."
+     ],
+     "why": "« Rano pracuję w hotelu ».",
+     "level": 1,
+     "passage": "t1"
+    },
+    {
+     "question": "Co robi Pierre po południu?",
+     "answer": "Uczy się polskiego.",
+     "wrong": [
+      "Pracuje.",
+      "Jeździ w góry."
+     ],
+     "why": "« Po południu uczę się polskiego ».",
+     "level": 1,
+     "passage": "t1"
+    },
+    {
+     "question": "Od kiedy mieszka w Poznaniu?",
+     "answer": "Od września.",
+     "wrong": [
+      "Od stycznia.",
+      "Od dwóch lat."
+     ],
+     "why": "« Od września mieszkam w Poznaniu ».",
+     "level": 1,
+     "passage": "t1"
+    },
+    {
+     "question": "Czy można iść do biblioteki w tę sobotę?",
+     "answer": "Nie, będzie zamknięta.",
+     "wrong": [
+      "Tak, rano.",
+      "Tak, do czternastej."
+     ],
+     "why": "« W tę sobotę biblioteka będzie zamknięta ».",
+     "level": 2,
+     "passage": "t2"
+    },
+    {
+     "question": "Do której biblioteka jest otwarta w niedzielę?",
+     "answer": "Do czternastej.",
+     "wrong": [
+      "Do dziesiątej.",
+      "Do dwudziestej."
+     ],
+     "why": "« Od dziesiątej do czternastej ».",
+     "level": 2,
+     "passage": "t2"
+    },
+    {
+     "question": "Ile książek można wypożyczyć?",
+     "answer": "Maksymalnie pięć.",
+     "wrong": [
+      "Trzy.",
+      "Dziesięć."
+     ],
+     "why": "« Maksymalnie pięć książek ».",
+     "level": 2,
+     "passage": "t2"
+    },
+    {
+     "question": "Czego NIE wymienia tekst jako zalety pracy z domu?",
+     "answer": "Wyższej pensji.",
+     "wrong": [
+      "Oszczędności czasu.",
+      "Łączenia pracy z rodziną."
+     ],
+     "why": "Le texte parle d'économies, pas d'un meilleur salaire.",
+     "level": 3,
+     "passage": "t3"
+    },
+    {
+     "question": "Za czym tęsknią niektórzy pracownicy?",
+     "answer": "Za kolegami.",
+     "wrong": [
+      "Za dojazdami.",
+      "Za starą pensją."
+     ],
+     "why": "« Niektórzy tęsknią za kolegami ».",
+     "level": 3,
+     "passage": "t3"
+    },
+    {
+     "question": "Co wybiera wiele firm?",
+     "answer": "Model mieszany.",
+     "wrong": [
+      "Zakaz pracy z domu.",
+      "Zamknięcie biur."
+     ],
+     "why": "« Wiele firm wybiera model mieszany ».",
+     "level": 3,
+     "passage": "t3"
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "title": "Compréhension orale",
+   "minutes": 9,
+   "instruction": "Écoute l'enregistrement (deux écoutes au maximum), puis réponds.",
+   "questions": [
+    {
+     "question": "Gdzie jest toaleta?",
+     "answer": "Na końcu korytarza, po prawej.",
+     "wrong": [
+      "Po lewej stronie.",
+      "Przy wejściu."
+     ],
+     "why": "« Na końcu korytarza, po prawej stronie ».",
+     "level": 1,
+     "passage": "a1"
+    },
+    {
+     "question": "Co zamawia klient?",
+     "answer": "Jeszcze jedną kawę.",
+     "wrong": [
+      "Rachunek.",
+      "Szklankę wody."
+     ],
+     "why": "« Poproszę jeszcze jedną kawę ».",
+     "level": 1,
+     "passage": "a1"
+    },
+    {
+     "question": "Co kupuje klientka?",
+     "answer": "Buty sportowe.",
+     "wrong": [
+      "Eleganckie buty.",
+      "Jedne i drugie."
+     ],
+     "why": "Les chaussures sont trop chères : elle prend les baskets.",
+     "level": 1,
+     "passage": "a2"
+    },
+    {
+     "question": "Ile płaci?",
+     "answer": "120 złotych.",
+     "wrong": [
+      "200 złotych.",
+      "320 złotych."
+     ],
+     "why": "« Buty sportowe kosztują sto dwadzieścia złotych ».",
+     "level": 1,
+     "passage": "a2"
+    },
+    {
+     "question": "Na którą byli umówieni na początku?",
+     "answer": "Na siódmą.",
+     "wrong": [
+      "Na ósmą.",
+      "Na szóstą."
+     ],
+     "why": "« Umówiliśmy się na siódmą ».",
+     "level": 2,
+     "passage": "a3"
+    },
+    {
+     "question": "Dlaczego Joanna się spóźni?",
+     "answer": "Późno wychodzi z pracy.",
+     "wrong": [
+      "Są korki.",
+      "Zaspała."
+     ],
+     "why": "« Późno wychodzę z pracy ».",
+     "level": 2,
+     "passage": "a3"
+    },
+    {
+     "question": "Gdzie się spotkają?",
+     "answer": "Przed kinem.",
+     "wrong": [
+      "W pracy.",
+      "Na dworcu."
+     ],
+     "why": "« Widzimy się o ósmej przed kinem ».",
+     "level": 2,
+     "passage": "a3"
+    },
+    {
+     "question": "O ile jest opóźniony pociąg?",
+     "answer": "O około czterdzieści minut.",
+     "wrong": [
+      "O piętnaście minut.",
+      "O godzinę."
+     ],
+     "why": "« Opóźniony o około czterdzieści minut ».",
+     "level": 3,
+     "passage": "a4"
+    },
+    {
+     "question": "Dlaczego pociąg jest opóźniony?",
+     "answer": "Z powodu awarii.",
+     "wrong": [
+      "Z powodu pogody.",
+      "Z powodu strajku."
+     ],
+     "why": "« Z powodu awarii sieci trakcyjnej ».",
+     "level": 3,
+     "passage": "a4"
+    }
+   ]
+  }
+ ],
+ "passages": {
+  "t1": {
+   "kind": "text",
+   "level": 1,
+   "text": "Mam na imię Pierre i jestem Francuzem. Od września mieszkam w Poznaniu. Rano pracuję w hotelu. Po południu uczę się polskiego w szkole językowej. W weekend jeżdżę w góry z kolegami z pracy."
+  },
+  "t2": {
+   "kind": "text",
+   "level": 2,
+   "text": "OGŁOSZENIE. Biblioteka miejska. W tę sobotę biblioteka będzie zamknięta z powodu remontu. W niedzielę będzie otwarta od dziesiątej do czternastej. Przypominamy, że każda osoba może wypożyczyć maksymalnie pięć książek na trzy tygodnie."
+  },
+  "t3": {
+   "kind": "text",
+   "level": 3,
+   "text": "Coraz więcej Polaków pracuje z domu co najmniej dwa dni w tygodniu. Według niedawnego badania większość z nich oszczędza w ten sposób czas i pieniądze na dojazdach i łatwiej łączy pracę z życiem rodzinnym. Niektórzy jednak tęsknią za kolegami i przyznają, że trudno im odpocząć po skończonym dniu pracy. Dlatego wiele firm wybiera model mieszany."
+  },
+  "a1": {
+   "kind": "audio",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "Klient",
+     "ko": "Przepraszam, gdzie jest toaleta?"
+    },
+    {
+     "speaker": "Kelner",
+     "ko": "Na końcu korytarza, po prawej stronie, obok kuchni."
+    },
+    {
+     "speaker": "Klient",
+     "ko": "Dziękuję. I poproszę jeszcze jedną kawę."
+    },
+    {
+     "speaker": "Kelner",
+     "ko": "Oczywiście, już niosę."
+    }
+   ]
+  },
+  "a2": {
+   "kind": "audio",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "Klientka",
+     "ko": "Ile kosztują te buty?"
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Dwieście złotych."
+    },
+    {
+     "speaker": "Klientka",
+     "ko": "Trochę drogo. A te buty sportowe?"
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Buty sportowe kosztują sto dwadzieścia złotych."
+    },
+    {
+     "speaker": "Klientka",
+     "ko": "Świetnie, wezmę buty sportowe."
+    }
+   ]
+  },
+  "a3": {
+   "kind": "audio",
+   "level": 2,
+   "lines": [
+    {
+     "speaker": "Joanna",
+     "ko": "Halo, Bartek? Tu Joanna. Słuchaj, umówiliśmy się na siódmą, prawda?"
+    },
+    {
+     "speaker": "Bartek",
+     "ko": "Tak. Co się stało?"
+    },
+    {
+     "speaker": "Joanna",
+     "ko": "Późno wychodzę z pracy. Będę koło ósmej. Nie przeszkadza ci to?"
+    },
+    {
+     "speaker": "Bartek",
+     "ko": "Nie, spokojnie. To widzimy się o ósmej przed kinem."
+    },
+    {
+     "speaker": "Joanna",
+     "ko": "Super, dzięki. Na razie!"
+    }
+   ]
+  },
+  "a4": {
+   "kind": "audio",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "Ogłoszenie",
+     "ko": "Szanowni pasażerowie, pociąg Intercity z Warszawy do Gdańska, planowany przyjazd o godzinie piętnastej dwadzieścia, jest opóźniony o około czterdzieści minut z powodu awarii sieci trakcyjnej. Pociąg przyjedzie na peron trzeci zamiast na peron pierwszy. Przepraszamy za utrudnienia."
+    }
+   ]
+  }
+ }
+}

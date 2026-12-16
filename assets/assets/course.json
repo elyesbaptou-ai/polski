@@ -1,0 +1,3084 @@
+{
+ "units": [
+  {
+   "id": "u01",
+   "number": 1,
+   "titleKo": "Mam na imię Claire",
+   "titleFr": "Je m'appelle Claire",
+   "level": 1,
+   "grammar": "być · mieć na imię · ty / pan, pani",
+   "situation": "Premier jour dans une école de langues de Cracovie : Claire rencontre Piotr et leur professeure.",
+   "lines": [
+    {
+     "speaker": "Nauczycielka",
+     "ko": "Dzień dobry wszystkim! Nazywam się Anna Nowak. Jestem waszą nauczycielką.",
+     "fr": "Bonjour à tous ! Je m'appelle Anna Nowak. Je suis votre professeure."
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Dzień dobry, pani profesor. Mam na imię Claire.",
+     "fr": "Bonjour, madame. Je m'appelle Claire."
+    },
+    {
+     "speaker": "Nauczycielka",
+     "ko": "Skąd pani jest, Claire?",
+     "fr": "D'où êtes-vous, Claire ?"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Jestem z Francji, z Lyonu.",
+     "fr": "Je viens de France, de Lyon."
+    },
+    {
+     "speaker": "Piotr",
+     "ko": "Cześć! Jestem Piotr. Jestem z Kanady, z Montrealu.",
+     "fr": "Salut ! Moi, c'est Piotr. Je viens du Canada, de Montréal."
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Miło mi, Piotr. Jesteś studentem?",
+     "fr": "Enchantée, Piotr. Tu es étudiant ?"
+    },
+    {
+     "speaker": "Piotr",
+     "ko": "Nie, jestem kucharzem. A ty?",
+     "fr": "Non, je suis cuisinier. Et toi ?"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Ja jestem pielęgniarką.",
+     "fr": "Moi, je suis infirmière."
+    },
+    {
+     "speaker": "Nauczycielka",
+     "ko": "Bardzo dobrze. Witamy w Krakowie!",
+     "fr": "Très bien. Bienvenue à Cracovie !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Skąd jest Claire?",
+     "answer": "Z Francji.",
+     "wrong": [
+      "Z Kanady.",
+      "Z Polski."
+     ],
+     "why": "Claire dit « Jestem z Francji »."
+    },
+    {
+     "question": "Kim jest pani Nowak?",
+     "answer": "Nauczycielką.",
+     "wrong": [
+      "Studentką.",
+      "Pielęgniarką."
+     ],
+     "why": "« Jestem waszą nauczycielką »."
+    },
+    {
+     "question": "Kim jest Piotr z zawodu?",
+     "answer": "Kucharzem.",
+     "wrong": [
+      "Studentem.",
+      "Nauczycielem."
+     ],
+     "why": "Piotr dit « jestem kucharzem »."
+    },
+    {
+     "question": "W jakim mieście są?",
+     "answer": "W Krakowie.",
+     "wrong": [
+      "W Lyonie.",
+      "W Montrealu."
+     ],
+     "why": "« Witamy w Krakowie! »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Być",
+     "body": "Jestem, jesteś, jest, jesteśmy, jesteście, są. Le pronom est souvent omis : jestem z Francji."
+    },
+    {
+     "title": "Le métier à l'instrumental",
+     "body": "Après być, le nom de métier prend -em (masc.) ou -ą (fém.) : jestem kucharzem, jestem pielęgniarką."
+    },
+    {
+     "title": "Ty ou pan / pani",
+     "body": "Ty entre amis. Pan (à un homme) ou pani (à une femme) avec le verbe à la 3e personne : skąd pani jest?"
+    }
+   ],
+   "drills": [
+    {
+     "question": "Ja ___ Claire.",
+     "answer": "mam na imię",
+     "wrong": [
+      "masz na imię",
+      "ma na imię"
+     ],
+     "why": "Ja : mam.",
+     "translation": "Je m'appelle Claire."
+    },
+    {
+     "question": "Ty ___ z Francji?",
+     "answer": "jesteś",
+     "wrong": [
+      "jest",
+      "jestem"
+     ],
+     "why": "Być avec ty : jesteś.",
+     "translation": "Tu viens de France ?"
+    },
+    {
+     "question": "Piotr jest ___.",
+     "answer": "kucharzem",
+     "wrong": [
+      "kucharz",
+      "kucharza"
+     ],
+     "why": "Après być : instrumental.",
+     "translation": "Piotr est cuisinier."
+    },
+    {
+     "question": "My ___ studentami.",
+     "answer": "jesteśmy",
+     "wrong": [
+      "są",
+      "jesteście"
+     ],
+     "why": "Być avec my : jesteśmy.",
+     "translation": "Nous sommes étudiants."
+    },
+    {
+     "question": "Skąd ___ jest? (à une femme)",
+     "answer": "pani",
+     "wrong": [
+      "ty",
+      "pan"
+     ],
+     "why": "À une femme : pani + 3e personne.",
+     "translation": "D'où êtes-vous, madame ?"
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u01_v01",
+     "hangul": "dzień dobry",
+     "romanization": "djègn DO-bry",
+     "french": "bonjour",
+     "level": 1
+    },
+    {
+     "id": "u01_v02",
+     "hangul": "cześć",
+     "romanization": "tchèchtch",
+     "french": "salut",
+     "level": 1
+    },
+    {
+     "id": "u01_v03",
+     "hangul": "jestem",
+     "romanization": "YÈ-stèmm",
+     "french": "je suis",
+     "level": 1
+    },
+    {
+     "id": "u01_v04",
+     "hangul": "mam na imię",
+     "romanization": "mamm na I-miè",
+     "french": "je m'appelle",
+     "level": 1
+    },
+    {
+     "id": "u01_v05",
+     "hangul": "skąd jesteś?",
+     "romanization": "skont YÈ-stèch ?",
+     "french": "d'où viens-tu ?",
+     "level": 1
+    },
+    {
+     "id": "u01_v06",
+     "hangul": "z Francji",
+     "romanization": "s FRANN-tsyi",
+     "french": "de France",
+     "level": 1
+    },
+    {
+     "id": "u01_v07",
+     "hangul": "student",
+     "romanization": "STOU-dènnt",
+     "french": "l'étudiant",
+     "level": 1
+    },
+    {
+     "id": "u01_v08",
+     "hangul": "nauczycielka",
+     "romanization": "na-ou-tchy-TCHÈL-ka",
+     "french": "la professeure",
+     "level": 1
+    },
+    {
+     "id": "u01_v09",
+     "hangul": "kucharz",
+     "romanization": "KOU-khach",
+     "french": "le cuisinier",
+     "level": 1
+    },
+    {
+     "id": "u01_v10",
+     "hangul": "pielęgniarka",
+     "romanization": "piè-lèng-GNAR-ka",
+     "french": "l'infirmière",
+     "level": 1
+    },
+    {
+     "id": "u01_v11",
+     "hangul": "miło mi",
+     "romanization": "MI-wo mi",
+     "french": "enchanté(e)",
+     "level": 1
+    },
+    {
+     "id": "u01_v12",
+     "hangul": "witamy",
+     "romanization": "vi-TA-my",
+     "french": "bienvenue",
+     "level": 1
+    },
+    {
+     "id": "u01_v13",
+     "hangul": "szkoła językowa",
+     "romanization": "CHKO-wa yin-zy-KO-va",
+     "french": "l'école de langues",
+     "level": 1
+    },
+    {
+     "id": "u01_v14",
+     "hangul": "bardzo dobrze",
+     "romanization": "BAR-dzo DO-bjè",
+     "french": "très bien",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "number": 2,
+   "titleKo": "Moja rodzina",
+   "titleFr": "Ma famille",
+   "level": 1,
+   "grammar": "mieć · possessifs · nombres",
+   "situation": "Claire montre une photo de sa famille à son amie Kasia.",
+   "lines": [
+    {
+     "speaker": "Kasia",
+     "ko": "Jakie ładne zdjęcie! Kto to jest?",
+     "fr": "Quelle jolie photo ! C'est qui ?"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "To są moi rodzice. Mój tata ma na imię Michel, a moja mama Anne.",
+     "fr": "Ce sont mes parents. Mon père s'appelle Michel, et ma mère Anne."
+    },
+    {
+     "speaker": "Kasia",
+     "ko": "Masz rodzeństwo?",
+     "fr": "Tu as des frères et sœurs ?"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Tak, mam brata i siostrę. Brat ma dwadzieścia lat.",
+     "fr": "Oui, j'ai un frère et une sœur. Mon frère a vingt ans."
+    },
+    {
+     "speaker": "Kasia",
+     "ko": "A siostra?",
+     "fr": "Et ta sœur ?"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Siostra ma piętnaście lat. Jeszcze chodzi do szkoły.",
+     "fr": "Ma sœur a quinze ans. Elle va encore à l'école."
+    },
+    {
+     "speaker": "Kasia",
+     "ko": "Ja nie mam rodzeństwa, ale mam dwa koty!",
+     "fr": "Moi, je n'ai pas de frères et sœurs, mais j'ai deux chats !"
+    },
+    {
+     "speaker": "Claire",
+     "ko": "Ha! Koty to też rodzina.",
+     "fr": "Ha ! Les chats, c'est aussi la famille."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Jak ma na imię tata Claire?",
+     "answer": "Michel.",
+     "wrong": [
+      "Anne.",
+      "Piotr."
+     ],
+     "why": "« Mój tata ma na imię Michel »."
+    },
+    {
+     "question": "Ile lat ma brat Claire?",
+     "answer": "Dwadzieścia.",
+     "wrong": [
+      "Piętnaście.",
+      "Dwanaście."
+     ],
+     "why": "« Brat ma dwadzieścia lat »."
+    },
+    {
+     "question": "Czy Kasia ma rodzeństwo?",
+     "answer": "Nie.",
+     "wrong": [
+      "Tak, brata.",
+      "Tak, siostrę."
+     ],
+     "why": "« Ja nie mam rodzeństwa »."
+    },
+    {
+     "question": "Ile kotów ma Kasia?",
+     "answer": "Dwa.",
+     "wrong": [
+      "Jeden.",
+      "Trzy."
+     ],
+     "why": "« Mam dwa koty »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Mieć",
+     "body": "Mam, masz, ma, mamy, macie, mają. L'âge se dit avec mieć : mam dwadzieścia lat."
+    },
+    {
+     "title": "Les possessifs",
+     "body": "Mój tata, moja mama, moje zdjęcie, moi rodzice : le possessif s'accorde avec le nom."
+    },
+    {
+     "title": "Nie + génitif",
+     "body": "Nie mam rodzeństwa : après la négation, le complément passe au génitif."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Ja ___ brata.",
+     "answer": "mam",
+     "wrong": [
+      "ma",
+      "masz"
+     ],
+     "why": "Mieć avec ja : mam.",
+     "translation": "J'ai un frère."
+    },
+    {
+     "question": "To jest ___ mama.",
+     "answer": "moja",
+     "wrong": [
+      "mój",
+      "moje"
+     ],
+     "why": "Mama est féminin : moja.",
+     "translation": "C'est ma maman."
+    },
+    {
+     "question": "Siostra ma piętnaście ___.",
+     "answer": "lat",
+     "wrong": [
+      "lata",
+      "roku"
+     ],
+     "why": "À partir de 5 : lat.",
+     "translation": "Ma sœur a quinze ans."
+    },
+    {
+     "question": "Nie mam ___ (siostra).",
+     "answer": "siostry",
+     "wrong": [
+      "siostrę",
+      "siostra"
+     ],
+     "why": "Après nie : génitif.",
+     "translation": "Je n'ai pas de sœur."
+    },
+    {
+     "question": "Kasia ma dwa ___.",
+     "answer": "koty",
+     "wrong": [
+      "kotów",
+      "kot"
+     ],
+     "why": "Avec 2-4 : nominatif pluriel.",
+     "translation": "Kasia a deux chats."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u02_v01",
+     "hangul": "rodzina",
+     "romanization": "ro-DJI-na",
+     "french": "la famille",
+     "level": 1
+    },
+    {
+     "id": "u02_v02",
+     "hangul": "rodzice",
+     "romanization": "ro-DJI-tsè",
+     "french": "les parents",
+     "level": 1
+    },
+    {
+     "id": "u02_v03",
+     "hangul": "tata",
+     "romanization": "TA-ta",
+     "french": "le papa",
+     "level": 1
+    },
+    {
+     "id": "u02_v04",
+     "hangul": "mama",
+     "romanization": "MA-ma",
+     "french": "la maman",
+     "level": 1
+    },
+    {
+     "id": "u02_v05",
+     "hangul": "brat",
+     "romanization": "brat",
+     "french": "le frère",
+     "level": 1
+    },
+    {
+     "id": "u02_v06",
+     "hangul": "siostra",
+     "romanization": "CHO-stra",
+     "french": "la sœur",
+     "level": 1
+    },
+    {
+     "id": "u02_v07",
+     "hangul": "rodzeństwo",
+     "romanization": "ro-DZÈGNST-fo",
+     "french": "les frères et sœurs",
+     "level": 1
+    },
+    {
+     "id": "u02_v08",
+     "hangul": "zdjęcie",
+     "romanization": "ZDYÈN-tchè",
+     "french": "la photo",
+     "level": 1
+    },
+    {
+     "id": "u02_v09",
+     "hangul": "mieć",
+     "romanization": "miètch",
+     "french": "avoir",
+     "level": 1
+    },
+    {
+     "id": "u02_v10",
+     "hangul": "ile masz lat?",
+     "romanization": "I-lè mach lat ?",
+     "french": "quel âge as-tu ?",
+     "level": 1
+    },
+    {
+     "id": "u02_v11",
+     "hangul": "dwadzieścia",
+     "romanization": "dva-DJÈ-chtcha",
+     "french": "vingt",
+     "level": 1
+    },
+    {
+     "id": "u02_v12",
+     "hangul": "piętnaście",
+     "romanization": "piènt-NA-chtchè",
+     "french": "quinze",
+     "level": 1
+    },
+    {
+     "id": "u02_v13",
+     "hangul": "kot",
+     "romanization": "kot",
+     "french": "le chat",
+     "level": 1
+    },
+    {
+     "id": "u02_v14",
+     "hangul": "jeszcze",
+     "romanization": "YÈ-chtchè",
+     "french": "encore",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "number": 3,
+   "titleKo": "Gdzie jest dworzec?",
+   "titleFr": "Où est la gare ?",
+   "level": 1,
+   "grammar": "locatif · gdzie jest · w / na",
+   "situation": "Marc cherche la gare dans une ville qu'il ne connaît pas.",
+   "lines": [
+    {
+     "speaker": "Marc",
+     "ko": "Przepraszam, gdzie jest dworzec kolejowy?",
+     "fr": "Excusez-moi, où est la gare ferroviaire ?"
+    },
+    {
+     "speaker": "Ola",
+     "ko": "Dworzec? Jest niedaleko, na placu Wolności.",
+     "fr": "La gare ? Elle n'est pas loin, sur la place de la Liberté."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "Czy jest tu też bankomat?",
+     "fr": "Il y a aussi un distributeur ici ?"
+    },
+    {
+     "speaker": "Ola",
+     "ko": "Tak, w banku, obok poczty.",
+     "fr": "Oui, à la banque, à côté de la poste."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "A gdzie jest dobra restauracja?",
+     "fr": "Et où y a-t-il un bon restaurant ?"
+    },
+    {
+     "speaker": "Ola",
+     "ko": "W centrum jest dużo restauracji. Polecam restaurację w rynku.",
+     "fr": "Dans le centre, il y a beaucoup de restaurants. Je vous recommande le restaurant sur la grand-place."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "Dziękuję bardzo!",
+     "fr": "Merci beaucoup !"
+    },
+    {
+     "speaker": "Ola",
+     "ko": "Nie ma za co. Miłego dnia!",
+     "fr": "De rien. Bonne journée !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Czego szuka Marc?",
+     "answer": "Dworca.",
+     "wrong": [
+      "Poczty.",
+      "Banku."
+     ],
+     "why": "« Gdzie jest dworzec kolejowy? »."
+    },
+    {
+     "question": "Gdzie jest dworzec?",
+     "answer": "Na placu Wolności.",
+     "wrong": [
+      "W centrum handlowym.",
+      "Obok poczty."
+     ],
+     "why": "« Na placu Wolności »."
+    },
+    {
+     "question": "Gdzie jest bankomat?",
+     "answer": "W banku, obok poczty.",
+     "wrong": [
+      "Na dworcu.",
+      "W restauracji."
+     ],
+     "why": "« W banku, obok poczty »."
+    },
+    {
+     "question": "Co poleca Ola?",
+     "answer": "Restaurację w rynku.",
+     "wrong": [
+      "Bankomat.",
+      "Hotel."
+     ],
+     "why": "« Polecam restaurację w rynku »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Le locatif",
+     "body": "Pour dire où l'on est : w / na + locatif. Bank → w banku, plac → na placu, centrum → w centrum."
+    },
+    {
+     "title": "W ou na",
+     "body": "Na pour certains lieux : na placu, na poczcie, na dworcu. W pour la plupart : w banku, w restauracji."
+    },
+    {
+     "title": "Obok + génitif",
+     "body": "Obok poczty = à côté de la poste. Poczta devient poczty."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Bankomat jest w ___.",
+     "answer": "banku",
+     "wrong": [
+      "bank",
+      "bankiem"
+     ],
+     "why": "W + locatif : banku.",
+     "translation": "Le distributeur est à la banque."
+    },
+    {
+     "question": "Dworzec jest ___ placu.",
+     "answer": "na",
+     "wrong": [
+      "w",
+      "do"
+     ],
+     "why": "On dit na placu.",
+     "translation": "La gare est sur la place."
+    },
+    {
+     "question": "Restauracja jest obok ___.",
+     "answer": "poczty",
+     "wrong": [
+      "poczta",
+      "poczcie"
+     ],
+     "why": "Obok + génitif.",
+     "translation": "Le restaurant est à côté de la poste."
+    },
+    {
+     "question": "Mieszkam w ___ (Warszawa).",
+     "answer": "Warszawie",
+     "wrong": [
+      "Warszawa",
+      "Warszawy"
+     ],
+     "why": "Locatif : Warszawie.",
+     "translation": "J'habite à Varsovie."
+    },
+    {
+     "question": "___ jest toaleta?",
+     "answer": "Gdzie",
+     "wrong": [
+      "Skąd",
+      "Kto"
+     ],
+     "why": "Gdzie = où.",
+     "translation": "Où sont les toilettes ?"
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u03_v01",
+     "hangul": "dworzec",
+     "romanization": "DVO-jèts",
+     "french": "la gare",
+     "level": 1
+    },
+    {
+     "id": "u03_v02",
+     "hangul": "gdzie jest?",
+     "romanization": "gdjè yèst ?",
+     "french": "où est ?",
+     "level": 1
+    },
+    {
+     "id": "u03_v03",
+     "hangul": "niedaleko",
+     "romanization": "gnè-da-LÈ-ko",
+     "french": "pas loin",
+     "level": 1
+    },
+    {
+     "id": "u03_v04",
+     "hangul": "plac",
+     "romanization": "plats",
+     "french": "la place",
+     "level": 1
+    },
+    {
+     "id": "u03_v05",
+     "hangul": "bankomat",
+     "romanization": "bann-KO-mat",
+     "french": "le distributeur",
+     "level": 1
+    },
+    {
+     "id": "u03_v06",
+     "hangul": "bank",
+     "romanization": "bannk",
+     "french": "la banque",
+     "level": 1
+    },
+    {
+     "id": "u03_v07",
+     "hangul": "poczta",
+     "romanization": "POTCH-ta",
+     "french": "la poste",
+     "level": 1
+    },
+    {
+     "id": "u03_v08",
+     "hangul": "obok",
+     "romanization": "O-bok",
+     "french": "à côté de",
+     "level": 1
+    },
+    {
+     "id": "u03_v09",
+     "hangul": "restauracja",
+     "romanization": "rè-staw-RA-tsya",
+     "french": "le restaurant",
+     "level": 1
+    },
+    {
+     "id": "u03_v10",
+     "hangul": "w centrum",
+     "romanization": "f TSÈNN-troumm",
+     "french": "dans le centre",
+     "level": 1
+    },
+    {
+     "id": "u03_v11",
+     "hangul": "rynek",
+     "romanization": "RY-nèk",
+     "french": "la grand-place",
+     "level": 1
+    },
+    {
+     "id": "u03_v12",
+     "hangul": "polecam",
+     "romanization": "po-LÈ-tsamm",
+     "french": "je recommande",
+     "level": 1
+    },
+    {
+     "id": "u03_v13",
+     "hangul": "nie ma za co",
+     "romanization": "gnè ma za tso",
+     "french": "de rien",
+     "level": 1
+    },
+    {
+     "id": "u03_v14",
+     "hangul": "miłego dnia",
+     "romanization": "mi-WÈ-go dgna",
+     "french": "bonne journée",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "number": 4,
+   "titleKo": "Mój dzień",
+   "titleFr": "Ma journée",
+   "level": 1,
+   "grammar": "présent · verbes avec się · l'heure",
+   "situation": "Ewa raconte sa journée à Thomas, un collègue arrivé de Belgique.",
+   "lines": [
+    {
+     "speaker": "Thomas",
+     "ko": "Ewa, o której wstajesz?",
+     "fr": "Ewa, à quelle heure tu te lèves ?"
+    },
+    {
+     "speaker": "Ewa",
+     "ko": "Wstaję o szóstej trzydzieści. Biorę prysznic i piję kawę.",
+     "fr": "Je me lève à six heures et demie. Je prends une douche et je bois un café."
+    },
+    {
+     "speaker": "Thomas",
+     "ko": "Tak wcześnie! Jak jeździsz do pracy?",
+     "fr": "Si tôt ! Comment tu vas au travail ?"
+    },
+    {
+     "speaker": "Ewa",
+     "ko": "Jeżdżę tramwajem. Pracuję od ósmej do szesnastej.",
+     "fr": "Je prends le tramway. Je travaille de huit heures à seize heures."
+    },
+    {
+     "speaker": "Thomas",
+     "ko": "A co robisz po pracy?",
+     "fr": "Et que fais-tu après le travail ?"
+    },
+    {
+     "speaker": "Ewa",
+     "ko": "Chodzę na siłownię albo gotuję obiad. Wieczorem czytam.",
+     "fr": "Je vais à la salle de sport ou je cuisine le repas. Le soir, je lis."
+    },
+    {
+     "speaker": "Thomas",
+     "ko": "A ja wstaję o dziewiątej, bo pracuję z domu!",
+     "fr": "Et moi, je me lève à neuf heures, parce que je travaille de chez moi !"
+    },
+    {
+     "speaker": "Ewa",
+     "ko": "Ale masz szczęście!",
+     "fr": "Tu as de la chance !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "O której wstaje Ewa?",
+     "answer": "O szóstej trzydzieści.",
+     "wrong": [
+      "O dziewiątej.",
+      "O ósmej."
+     ],
+     "why": "« Wstaję o szóstej trzydzieści »."
+    },
+    {
+     "question": "Jak Ewa jeździ do pracy?",
+     "answer": "Tramwajem.",
+     "wrong": [
+      "Autobusem.",
+      "Samochodem."
+     ],
+     "why": "« Jeżdżę tramwajem »."
+    },
+    {
+     "question": "Co Ewa robi wieczorem?",
+     "answer": "Czyta.",
+     "wrong": [
+      "Gotuje.",
+      "Pracuje."
+     ],
+     "why": "« Wieczorem czytam »."
+    },
+    {
+     "question": "Dlaczego Thomas wstaje późno?",
+     "answer": "Bo pracuje z domu.",
+     "wrong": [
+      "Bo jest chory.",
+      "Bo ma urlop."
+     ],
+     "why": "« Bo pracuję z domu »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Le présent",
+     "body": "Wstawać : wstaję, wstajesz. Pracować : pracuję, pracujesz. Czytać : czytam, czytasz."
+    },
+    {
+     "title": "L'heure",
+     "body": "O + ordinal au locatif : o szóstej (à six heures), o ósmej, o dziewiątej."
+    },
+    {
+     "title": "Le moyen de transport",
+     "body": "Instrumental sans préposition : jeżdżę tramwajem, autobusem, rowerem."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Ja ___ o siódmej.",
+     "answer": "wstaję",
+     "wrong": [
+      "wstajesz",
+      "wstaje"
+     ],
+     "why": "Ja : wstaję.",
+     "translation": "Je me lève à sept heures."
+    },
+    {
+     "question": "Ewa ___ w biurze.",
+     "answer": "pracuje",
+     "wrong": [
+      "pracuję",
+      "pracujesz"
+     ],
+     "why": "Ona : pracuje.",
+     "translation": "Ewa travaille au bureau."
+    },
+    {
+     "question": "Jeżdżę do pracy ___.",
+     "answer": "tramwajem",
+     "wrong": [
+      "tramwaj",
+      "tramwaju"
+     ],
+     "why": "Instrumental : -em.",
+     "translation": "Je vais au travail en tramway."
+    },
+    {
+     "question": "Pracuję ___ ósmej do szesnastej.",
+     "answer": "od",
+     "wrong": [
+      "do",
+      "o"
+     ],
+     "why": "Od… do… = de… à…",
+     "translation": "Je travaille de huit à seize heures."
+    },
+    {
+     "question": "Wieczorem ___ książkę.",
+     "answer": "czytam",
+     "wrong": [
+      "czyta",
+      "czytasz"
+     ],
+     "why": "Ja : czytam.",
+     "translation": "Le soir, je lis un livre."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u04_v01",
+     "hangul": "wstawać",
+     "romanization": "FSTA-vatch",
+     "french": "se lever",
+     "level": 1
+    },
+    {
+     "id": "u04_v02",
+     "hangul": "o której?",
+     "romanization": "o KTOU-rèy ?",
+     "french": "à quelle heure ?",
+     "level": 1
+    },
+    {
+     "id": "u04_v03",
+     "hangul": "prysznic",
+     "romanization": "PRYCH-nits",
+     "french": "la douche",
+     "level": 1
+    },
+    {
+     "id": "u04_v04",
+     "hangul": "pić kawę",
+     "romanization": "pitch KA-vè",
+     "french": "boire un café",
+     "level": 1
+    },
+    {
+     "id": "u04_v05",
+     "hangul": "wcześnie",
+     "romanization": "FTCHÈCH-gnè",
+     "french": "tôt",
+     "level": 1
+    },
+    {
+     "id": "u04_v06",
+     "hangul": "tramwaj",
+     "romanization": "TRAMM-vay",
+     "french": "le tramway",
+     "level": 1
+    },
+    {
+     "id": "u04_v07",
+     "hangul": "pracować",
+     "romanization": "pra-TSO-vatch",
+     "french": "travailler",
+     "level": 1
+    },
+    {
+     "id": "u04_v08",
+     "hangul": "po pracy",
+     "romanization": "po PRA-tsy",
+     "french": "après le travail",
+     "level": 1
+    },
+    {
+     "id": "u04_v09",
+     "hangul": "siłownia",
+     "romanization": "chi-WOV-gna",
+     "french": "la salle de sport",
+     "level": 1
+    },
+    {
+     "id": "u04_v10",
+     "hangul": "gotować",
+     "romanization": "go-TO-vatch",
+     "french": "cuisiner",
+     "level": 1
+    },
+    {
+     "id": "u04_v11",
+     "hangul": "wieczorem",
+     "romanization": "viè-TCHO-rèmm",
+     "french": "le soir",
+     "level": 1
+    },
+    {
+     "id": "u04_v12",
+     "hangul": "czytać",
+     "romanization": "TCHY-tatch",
+     "french": "lire",
+     "level": 1
+    },
+    {
+     "id": "u04_v13",
+     "hangul": "z domu",
+     "romanization": "z DO-mou",
+     "french": "de chez soi",
+     "level": 1
+    },
+    {
+     "id": "u04_v14",
+     "hangul": "mieć szczęście",
+     "romanization": "miètch CHTCHIN-chtchè",
+     "french": "avoir de la chance",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "number": 5,
+   "titleKo": "Na targu",
+   "titleFr": "Au marché",
+   "level": 1,
+   "grammar": "accusatif · ile kosztuje? · nombres jusqu'à 100",
+   "situation": "Anna fait ses courses au marché, à Wrocław.",
+   "lines": [
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Dzień dobry! Co podać?",
+     "fr": "Bonjour ! Qu'est-ce que je vous sers ?"
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Dzień dobry. Poproszę kilogram pomidorów.",
+     "fr": "Bonjour. Un kilo de tomates, s'il vous plaît."
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Proszę bardzo. Coś jeszcze?",
+     "fr": "Voilà. Autre chose ?"
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Tak, poproszę też ogórki i jedną cebulę.",
+     "fr": "Oui, je voudrais aussi des concombres et un oignon."
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Mamy dzisiaj świeże truskawki. Bardzo słodkie!",
+     "fr": "Nous avons des fraises fraîches aujourd'hui. Très sucrées !"
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Ile kosztują?",
+     "fr": "Combien elles coûtent ?"
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Dwadzieścia złotych za kilogram.",
+     "fr": "Vingt zlotys le kilo."
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Dobrze, wezmę pół kilograma. Ile płacę?",
+     "fr": "D'accord, j'en prends un demi-kilo. Combien je vous dois ?"
+    },
+    {
+     "speaker": "Sprzedawca",
+     "ko": "Razem trzydzieści osiem złotych.",
+     "fr": "Trente-huit zlotys en tout."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Gdzie jest Anna?",
+     "answer": "Na targu.",
+     "wrong": [
+      "W supermarkecie.",
+      "W restauracji."
+     ],
+     "why": "Le titre et le dialogue : na targu."
+    },
+    {
+     "question": "Ile pomidorów kupuje Anna?",
+     "answer": "Kilogram.",
+     "wrong": [
+      "Pół kilograma.",
+      "Dwa kilogramy."
+     ],
+     "why": "« Poproszę kilogram pomidorów »."
+    },
+    {
+     "question": "Ile kosztują truskawki?",
+     "answer": "Dwadzieścia złotych za kilogram.",
+     "wrong": [
+      "Trzydzieści osiem złotych.",
+      "Dziesięć złotych."
+     ],
+     "why": "« Dwadzieścia złotych za kilogram »."
+    },
+    {
+     "question": "Ile płaci Anna razem?",
+     "answer": "Trzydzieści osiem złotych.",
+     "wrong": [
+      "Dwadzieścia złotych.",
+      "Pięćdziesiąt złotych."
+     ],
+     "why": "« Razem trzydzieści osiem złotych »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "L'accusatif",
+     "body": "Le complément direct : cebula → poproszę cebulę. Les masculins non animés ne changent pas : poproszę chleb."
+    },
+    {
+     "title": "Les quantités",
+     "body": "Kilogram, pół kilograma, butelka, paczka + génitif : kilogram pomidorów, butelka wody."
+    },
+    {
+     "title": "Złoty et les nombres",
+     "body": "2-4 : złote (dwa złote). 5 et plus : złotych (pięć złotych, dwadzieścia złotych)."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Poproszę ___ (cebula).",
+     "answer": "cebulę",
+     "wrong": [
+      "cebula",
+      "cebuli"
+     ],
+     "why": "Accusatif féminin : -ę.",
+     "translation": "Un oignon, s'il vous plaît."
+    },
+    {
+     "question": "Kilogram ___ (pomidory).",
+     "answer": "pomidorów",
+     "wrong": [
+      "pomidory",
+      "pomidorach"
+     ],
+     "why": "Quantité + génitif pluriel.",
+     "translation": "Un kilo de tomates."
+    },
+    {
+     "question": "To kosztuje pięć ___.",
+     "answer": "złotych",
+     "wrong": [
+      "złote",
+      "złoty"
+     ],
+     "why": "À partir de 5 : złotych.",
+     "translation": "Ça coûte cinq zlotys."
+    },
+    {
+     "question": "To kosztuje dwa ___.",
+     "answer": "złote",
+     "wrong": [
+      "złotych",
+      "złoty"
+     ],
+     "why": "De 2 à 4 : złote.",
+     "translation": "Ça coûte deux zlotys."
+    },
+    {
+     "question": "___ kosztują truskawki?",
+     "answer": "Ile",
+     "wrong": [
+      "Co",
+      "Jak"
+     ],
+     "why": "Ile = combien.",
+     "translation": "Combien coûtent les fraises ?"
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u05_v01",
+     "hangul": "targ",
+     "romanization": "tark",
+     "french": "le marché",
+     "level": 1
+    },
+    {
+     "id": "u05_v02",
+     "hangul": "co podać?",
+     "romanization": "tso PO-datch ?",
+     "french": "qu'est-ce que je vous sers ?",
+     "level": 1
+    },
+    {
+     "id": "u05_v03",
+     "hangul": "poproszę",
+     "romanization": "po-PRO-chè",
+     "french": "je voudrais, s'il vous plaît",
+     "level": 1
+    },
+    {
+     "id": "u05_v04",
+     "hangul": "kilogram",
+     "romanization": "ki-LO-gramm",
+     "french": "le kilo",
+     "level": 1
+    },
+    {
+     "id": "u05_v05",
+     "hangul": "pomidory",
+     "romanization": "po-mi-DO-ry",
+     "french": "les tomates",
+     "level": 1
+    },
+    {
+     "id": "u05_v06",
+     "hangul": "ogórki",
+     "romanization": "o-GOUR-ki",
+     "french": "les concombres",
+     "level": 1
+    },
+    {
+     "id": "u05_v07",
+     "hangul": "cebula",
+     "romanization": "tsè-BOU-la",
+     "french": "l'oignon",
+     "level": 1
+    },
+    {
+     "id": "u05_v08",
+     "hangul": "świeży",
+     "romanization": "CHFIÈ-jy",
+     "french": "frais",
+     "level": 1
+    },
+    {
+     "id": "u05_v09",
+     "hangul": "truskawki",
+     "romanization": "trou-SKAF-ki",
+     "french": "les fraises",
+     "level": 1
+    },
+    {
+     "id": "u05_v10",
+     "hangul": "słodki",
+     "romanization": "SWOT-ki",
+     "french": "sucré",
+     "level": 1
+    },
+    {
+     "id": "u05_v11",
+     "hangul": "ile kosztuje?",
+     "romanization": "I-lè ko-CHTOU-yè ?",
+     "french": "combien ça coûte ?",
+     "level": 1
+    },
+    {
+     "id": "u05_v12",
+     "hangul": "pół kilograma",
+     "romanization": "pouw ki-lo-GRA-ma",
+     "french": "un demi-kilo",
+     "level": 1
+    },
+    {
+     "id": "u05_v13",
+     "hangul": "razem",
+     "romanization": "RA-zèmm",
+     "french": "en tout, ensemble",
+     "level": 1
+    },
+    {
+     "id": "u05_v14",
+     "hangul": "coś jeszcze?",
+     "romanization": "tsoch YÈ-chtchè ?",
+     "french": "autre chose ?",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "number": 6,
+   "titleKo": "Lubię piłkę nożną",
+   "titleFr": "J'aime le football",
+   "level": 1,
+   "grammar": "lubić · podobać się · też / też nie",
+   "situation": "Marta et Paweł parlent de leurs goûts pendant une pause.",
+   "lines": [
+    {
+     "speaker": "Paweł",
+     "ko": "Marta, co lubisz robić w wolnym czasie?",
+     "fr": "Marta, qu'est-ce que tu aimes faire pendant ton temps libre ?"
+    },
+    {
+     "speaker": "Marta",
+     "ko": "Lubię czytać i chodzić do kina. A ty?",
+     "fr": "J'aime lire et aller au cinéma. Et toi ?"
+    },
+    {
+     "speaker": "Paweł",
+     "ko": "Ja lubię sport, szczególnie piłkę nożną.",
+     "fr": "Moi, j'aime le sport, surtout le football."
+    },
+    {
+     "speaker": "Marta",
+     "ko": "Ja nie lubię piłki nożnej. Wolę siatkówkę.",
+     "fr": "Moi, je n'aime pas le football. Je préfère le volley-ball."
+    },
+    {
+     "speaker": "Paweł",
+     "ko": "A muzyka? Podoba ci się polski rap?",
+     "fr": "Et la musique ? Le rap polonais te plaît ?"
+    },
+    {
+     "speaker": "Marta",
+     "ko": "Nie bardzo. Wolę jazz.",
+     "fr": "Pas trop. Je préfère le jazz."
+    },
+    {
+     "speaker": "Paweł",
+     "ko": "Ja też lubię jazz! W sobotę jest koncert w parku.",
+     "fr": "Moi aussi, j'aime le jazz ! Samedi, il y a un concert au parc."
+    },
+    {
+     "speaker": "Marta",
+     "ko": "Świetnie, chodźmy razem!",
+     "fr": "Génial, allons-y ensemble !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Co lubi robić Marta?",
+     "answer": "Czytać i chodzić do kina.",
+     "wrong": [
+      "Grać w piłkę.",
+      "Słuchać rapu."
+     ],
+     "why": "« Lubię czytać i chodzić do kina »."
+    },
+    {
+     "question": "Jaki sport woli Marta?",
+     "answer": "Siatkówkę.",
+     "wrong": [
+      "Piłkę nożną.",
+      "Tenis."
+     ],
+     "why": "« Wolę siatkówkę »."
+    },
+    {
+     "question": "Czy Marcie podoba się polski rap?",
+     "answer": "Nie bardzo.",
+     "wrong": [
+      "Tak, bardzo.",
+      "Nie wie."
+     ],
+     "why": "« Nie bardzo »."
+    },
+    {
+     "question": "Kiedy jest koncert?",
+     "answer": "W sobotę.",
+     "wrong": [
+      "W niedzielę.",
+      "Dzisiaj."
+     ],
+     "why": "« W sobotę jest koncert w parku »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Lubić",
+     "body": "Lubię, lubisz, lubi + accusatif (lubię kawę) ou + infinitif (lubię czytać)."
+    },
+    {
+     "title": "Podobać się",
+     "body": "La chose qui plaît est le sujet, la personne au datif : podoba mi się ten film."
+    },
+    {
+     "title": "Wolę",
+     "body": "Woleć = préférer : wolę, wolisz, woli. Nie lubię + génitif : nie lubię piłki nożnej."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Lubię ___ (muzyka).",
+     "answer": "muzykę",
+     "wrong": [
+      "muzyka",
+      "muzyki"
+     ],
+     "why": "Lubić + accusatif.",
+     "translation": "J'aime la musique."
+    },
+    {
+     "question": "Nie lubię ___ (kawa).",
+     "answer": "kawy",
+     "wrong": [
+      "kawę",
+      "kawa"
+     ],
+     "why": "Après nie : génitif.",
+     "translation": "Je n'aime pas le café."
+    },
+    {
+     "question": "Podoba ___ się ten film.",
+     "answer": "mi",
+     "wrong": [
+      "ja",
+      "mnie"
+     ],
+     "why": "Mi = à moi (datif).",
+     "translation": "Ce film me plaît."
+    },
+    {
+     "question": "Ja ___ jazz.",
+     "answer": "wolę",
+     "wrong": [
+      "woli",
+      "wolisz"
+     ],
+     "why": "Ja : wolę.",
+     "translation": "Je préfère le jazz."
+    },
+    {
+     "question": "Marta lubi ___ do kina.",
+     "answer": "chodzić",
+     "wrong": [
+      "chodzi",
+      "chodzę"
+     ],
+     "why": "Lubić + infinitif.",
+     "translation": "Marta aime aller au cinéma."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u06_v01",
+     "hangul": "lubić",
+     "romanization": "LOU-bitch",
+     "french": "aimer bien",
+     "level": 1
+    },
+    {
+     "id": "u06_v02",
+     "hangul": "wolny czas",
+     "romanization": "VOL-ny tchas",
+     "french": "le temps libre",
+     "level": 1
+    },
+    {
+     "id": "u06_v03",
+     "hangul": "kino",
+     "romanization": "KI-no",
+     "french": "le cinéma",
+     "level": 1
+    },
+    {
+     "id": "u06_v04",
+     "hangul": "sport",
+     "romanization": "sport",
+     "french": "le sport",
+     "level": 1
+    },
+    {
+     "id": "u06_v05",
+     "hangul": "piłka nożna",
+     "romanization": "PIW-ka NOJ-na",
+     "french": "le football",
+     "level": 1
+    },
+    {
+     "id": "u06_v06",
+     "hangul": "siatkówka",
+     "romanization": "chat-KOUF-ka",
+     "french": "le volley-ball",
+     "level": 1
+    },
+    {
+     "id": "u06_v07",
+     "hangul": "woleć",
+     "romanization": "VO-lètch",
+     "french": "préférer",
+     "level": 1
+    },
+    {
+     "id": "u06_v08",
+     "hangul": "podobać się",
+     "romanization": "po-DO-batch chè",
+     "french": "plaire",
+     "level": 1
+    },
+    {
+     "id": "u06_v09",
+     "hangul": "muzyka",
+     "romanization": "MOU-zy-ka",
+     "french": "la musique",
+     "level": 1
+    },
+    {
+     "id": "u06_v10",
+     "hangul": "nie bardzo",
+     "romanization": "gnè BAR-dzo",
+     "french": "pas trop",
+     "level": 1
+    },
+    {
+     "id": "u06_v11",
+     "hangul": "ja też",
+     "romanization": "ya tèch",
+     "french": "moi aussi",
+     "level": 1
+    },
+    {
+     "id": "u06_v12",
+     "hangul": "koncert",
+     "romanization": "KONN-tsèrt",
+     "french": "le concert",
+     "level": 1
+    },
+    {
+     "id": "u06_v13",
+     "hangul": "park",
+     "romanization": "park",
+     "french": "le parc",
+     "level": 1
+    },
+    {
+     "id": "u06_v14",
+     "hangul": "chodźmy",
+     "romanization": "KHODJ-my",
+     "french": "allons-y",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "id": "u07",
+   "number": 7,
+   "titleKo": "Plany na weekend",
+   "titleFr": "Les projets du week-end",
+   "level": 2,
+   "grammar": "futur · proposer · se donner rendez-vous",
+   "situation": "Zosia et Jakub organisent leur week-end à Sopot.",
+   "lines": [
+    {
+     "speaker": "Jakub",
+     "ko": "Zosia, co będziesz robić w weekend?",
+     "fr": "Zosia, que vas-tu faire ce week-end ?"
+    },
+    {
+     "speaker": "Zosia",
+     "ko": "W sobotę będę sprzątać mieszkanie, ale w niedzielę jestem wolna.",
+     "fr": "Samedi, je vais faire le ménage, mais dimanche je suis libre."
+    },
+    {
+     "speaker": "Jakub",
+     "ko": "Może pojedziemy do Sopotu? Będzie ładna pogoda.",
+     "fr": "Si on allait à Sopot ? Il va faire beau."
+    },
+    {
+     "speaker": "Zosia",
+     "ko": "Dobry pomysł! Pojedziemy pociągiem?",
+     "fr": "Bonne idée ! On y va en train ?"
+    },
+    {
+     "speaker": "Jakub",
+     "ko": "Tak, kupię bilety przez internet.",
+     "fr": "Oui, j'achèterai les billets sur internet."
+    },
+    {
+     "speaker": "Zosia",
+     "ko": "Super. Gdzie się spotkamy?",
+     "fr": "Super. Où est-ce qu'on se retrouve ?"
+    },
+    {
+     "speaker": "Jakub",
+     "ko": "Na dworcu, o dziesiątej.",
+     "fr": "À la gare, à dix heures."
+    },
+    {
+     "speaker": "Zosia",
+     "ko": "Dobrze. Wezmę kanapki na drogę.",
+     "fr": "D'accord. Je prendrai des sandwichs pour la route."
+    },
+    {
+     "speaker": "Jakub",
+     "ko": "Świetnie, to do niedzieli!",
+     "fr": "Parfait, alors à dimanche !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Co będzie robić Zosia w sobotę?",
+     "answer": "Będzie sprzątać.",
+     "wrong": [
+      "Pojedzie do Sopotu.",
+      "Będzie pracować."
+     ],
+     "why": "« W sobotę będę sprzątać mieszkanie »."
+    },
+    {
+     "question": "Dokąd pojadą w niedzielę?",
+     "answer": "Do Sopotu.",
+     "wrong": [
+      "Do Krakowa.",
+      "Nad jezioro."
+     ],
+     "why": "« Może pojedziemy do Sopotu? »."
+    },
+    {
+     "question": "Kto kupi bilety?",
+     "answer": "Jakub.",
+     "wrong": [
+      "Zosia.",
+      "Kasjerka."
+     ],
+     "why": "Jakub : « kupię bilety przez internet »."
+    },
+    {
+     "question": "Gdzie się spotkają?",
+     "answer": "Na dworcu.",
+     "wrong": [
+      "W kawiarni.",
+      "W Sopocie."
+     ],
+     "why": "« Na dworcu, o dziesiątej »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Le futur imperfectif",
+     "body": "Będę, będziesz, będzie… + infinitif : będę sprzątać (je ferai le ménage)."
+    },
+    {
+     "title": "Le futur perfectif",
+     "body": "Le perfectif conjugué comme un présent a un sens futur : kupię (j'achèterai), pojedziemy (nous irons)."
+    },
+    {
+     "title": "Proposer",
+     "body": "Może + futur : może pojedziemy…? Ou l'impératif : chodźmy! (allons-y !)."
+    }
+   ],
+   "drills": [
+    {
+     "question": "W sobotę ___ sprzątać.",
+     "answer": "będę",
+     "wrong": [
+      "będzie",
+      "jestem"
+     ],
+     "why": "Ja : będę.",
+     "translation": "Samedi, je ferai le ménage."
+    },
+    {
+     "question": "Co ___ robić w weekend? (ty)",
+     "answer": "będziesz",
+     "wrong": [
+      "będzie",
+      "będę"
+     ],
+     "why": "Ty : będziesz.",
+     "translation": "Que vas-tu faire ce week-end ?"
+    },
+    {
+     "question": "Jutro ___ bilety. (kupić, ja)",
+     "answer": "kupię",
+     "wrong": [
+      "kupuję",
+      "kupiłem"
+     ],
+     "why": "Perfectif au présent = futur.",
+     "translation": "Demain, j'achèterai les billets."
+    },
+    {
+     "question": "Gdzie się ___? (spotkać, my)",
+     "answer": "spotkamy",
+     "wrong": [
+      "spotykamy",
+      "spotkali"
+     ],
+     "why": "Spotkać się (perfectif) : spotkamy.",
+     "translation": "Où se retrouvera-t-on ?"
+    },
+    {
+     "question": "Jedziemy do ___ (Sopot).",
+     "answer": "Sopotu",
+     "wrong": [
+      "Sopot",
+      "Sopocie"
+     ],
+     "why": "Do + génitif.",
+     "translation": "Nous allons à Sopot."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u07_v01",
+     "hangul": "weekend",
+     "romanization": "vè-È-kènnt",
+     "french": "le week-end",
+     "level": 2
+    },
+    {
+     "id": "u07_v02",
+     "hangul": "plany",
+     "romanization": "PLA-ny",
+     "french": "les projets",
+     "level": 2
+    },
+    {
+     "id": "u07_v03",
+     "hangul": "sprzątać",
+     "romanization": "SPCHON-tatch",
+     "french": "faire le ménage",
+     "level": 2
+    },
+    {
+     "id": "u07_v04",
+     "hangul": "wolny",
+     "romanization": "VOL-ny",
+     "french": "libre",
+     "level": 2
+    },
+    {
+     "id": "u07_v05",
+     "hangul": "pojedziemy",
+     "romanization": "po-yè-DJÈ-my",
+     "french": "nous irons",
+     "level": 2
+    },
+    {
+     "id": "u07_v06",
+     "hangul": "dobry pomysł",
+     "romanization": "DO-bry PO-mysw",
+     "french": "bonne idée",
+     "level": 2
+    },
+    {
+     "id": "u07_v07",
+     "hangul": "kupić",
+     "romanization": "KOU-pitch",
+     "french": "acheter (une fois)",
+     "level": 2
+    },
+    {
+     "id": "u07_v08",
+     "hangul": "przez internet",
+     "romanization": "pchès inn-TÈR-nèt",
+     "french": "sur internet",
+     "level": 2
+    },
+    {
+     "id": "u07_v09",
+     "hangul": "spotkać się",
+     "romanization": "SPOT-katch chè",
+     "french": "se retrouver",
+     "level": 2
+    },
+    {
+     "id": "u07_v10",
+     "hangul": "na dworcu",
+     "romanization": "na DVOR-tsou",
+     "french": "à la gare",
+     "level": 2
+    },
+    {
+     "id": "u07_v11",
+     "hangul": "o dziesiątej",
+     "romanization": "o djè-CHON-tèy",
+     "french": "à dix heures",
+     "level": 2
+    },
+    {
+     "id": "u07_v12",
+     "hangul": "kanapki",
+     "romanization": "ka-NAP-ki",
+     "french": "les sandwichs",
+     "level": 2
+    },
+    {
+     "id": "u07_v13",
+     "hangul": "na drogę",
+     "romanization": "na DRO-guè",
+     "french": "pour la route",
+     "level": 2
+    },
+    {
+     "id": "u07_v14",
+     "hangul": "do niedzieli",
+     "romanization": "do gnè-DJÈ-li",
+     "french": "à dimanche",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": "u08",
+   "number": 8,
+   "titleKo": "Jak było na wakacjach?",
+   "titleFr": "Comment étaient les vacances ?",
+   "level": 2,
+   "grammar": "passé · genre au passé · marqueurs du passé",
+   "situation": "Magda raconte ses vacances dans les Tatras à son ami Marc.",
+   "lines": [
+    {
+     "speaker": "Marc",
+     "ko": "Cześć, Magda! Jak było na wakacjach?",
+     "fr": "Salut, Magda ! C'était comment, les vacances ?"
+    },
+    {
+     "speaker": "Magda",
+     "ko": "Wspaniale! Byłam tydzień w Zakopanem.",
+     "fr": "Génial ! J'ai passé une semaine à Zakopane."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "Co tam robiłaś?",
+     "fr": "Qu'est-ce que tu as fait là-bas ?"
+    },
+    {
+     "speaker": "Magda",
+     "ko": "Chodziłam po górach i jadłam oscypki.",
+     "fr": "J'ai fait des randonnées en montagne et j'ai mangé des oscypki."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "A jaka była pogoda?",
+     "fr": "Et quel temps faisait-il ?"
+    },
+    {
+     "speaker": "Magda",
+     "ko": "Na początku padało, ale potem było słonecznie.",
+     "fr": "Au début il pleuvait, mais ensuite il a fait beau."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "Weszłaś na Giewont?",
+     "fr": "Tu es montée sur le Giewont ?"
+    },
+    {
+     "speaker": "Magda",
+     "ko": "Tak! Było trudno, ale widok był niesamowity.",
+     "fr": "Oui ! C'était dur, mais la vue était incroyable."
+    },
+    {
+     "speaker": "Marc",
+     "ko": "Zazdroszczę! Ja cały lipiec pracowałem.",
+     "fr": "Je t'envie ! Moi, j'ai travaillé tout juillet."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Gdzie była Magda?",
+     "answer": "W Zakopanem.",
+     "wrong": [
+      "W Gdańsku.",
+      "W Warszawie."
+     ],
+     "why": "« Byłam tydzień w Zakopanem »."
+    },
+    {
+     "question": "Jak długo tam była?",
+     "answer": "Tydzień.",
+     "wrong": [
+      "Miesiąc.",
+      "Dwa dni."
+     ],
+     "why": "« Byłam tydzień »."
+    },
+    {
+     "question": "Jaka była pogoda na początku?",
+     "answer": "Padało.",
+     "wrong": [
+      "Było słonecznie.",
+      "Było gorąco."
+     ],
+     "why": "« Na początku padało »."
+    },
+    {
+     "question": "Co robił Marc w lipcu?",
+     "answer": "Pracował.",
+     "wrong": [
+      "Był w górach.",
+      "Był nad morzem."
+     ],
+     "why": "« Ja cały lipiec pracowałem »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Le passé et le genre",
+     "body": "Une femme dit byłam, robiłam ; un homme dit byłem, robiłem. 3e personne : był, była."
+    },
+    {
+     "title": "Il pleuvait, il faisait beau",
+     "body": "Au passé impersonnel, on emploie le neutre : padało, było słonecznie, było trudno."
+    },
+    {
+     "title": "Jeść au passé",
+     "body": "Jadłem (homme), jadłam (femme), jadł, jadła."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Magda ___ w górach.",
+     "answer": "była",
+     "wrong": [
+      "był",
+      "byłam"
+     ],
+     "why": "Ona : była.",
+     "translation": "Magda était à la montagne."
+    },
+    {
+     "question": "Marc, co ___ w lipcu?",
+     "answer": "robiłeś",
+     "wrong": [
+      "robiłaś",
+      "robił"
+     ],
+     "why": "Un homme, ty : -łeś.",
+     "translation": "Marc, qu'as-tu fait en juillet ?"
+    },
+    {
+     "question": "Wczoraj ___ cały dzień. (padać)",
+     "answer": "padało",
+     "wrong": [
+      "padał",
+      "padała"
+     ],
+     "why": "Impersonnel : neutre.",
+     "translation": "Hier, il a plu toute la journée."
+    },
+    {
+     "question": "Ja (Magda) ___ oscypki.",
+     "answer": "jadłam",
+     "wrong": [
+      "jadłem",
+      "jadła"
+     ],
+     "why": "Femme, ja : -łam.",
+     "translation": "J'ai mangé des oscypki."
+    },
+    {
+     "question": "Widok ___ niesamowity.",
+     "answer": "był",
+     "wrong": [
+      "była",
+      "było"
+     ],
+     "why": "Widok est masculin : był.",
+     "translation": "La vue était incroyable."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u08_v01",
+     "hangul": "wakacje",
+     "romanization": "va-KA-tsyè",
+     "french": "les vacances",
+     "level": 2
+    },
+    {
+     "id": "u08_v02",
+     "hangul": "jak było?",
+     "romanization": "yak BY-wo ?",
+     "french": "comment c'était ?",
+     "level": 2
+    },
+    {
+     "id": "u08_v03",
+     "hangul": "wspaniale",
+     "romanization": "fspa-GNA-lè",
+     "french": "génial",
+     "level": 2
+    },
+    {
+     "id": "u08_v04",
+     "hangul": "tydzień",
+     "romanization": "TY-djègn",
+     "french": "une semaine",
+     "level": 2
+    },
+    {
+     "id": "u08_v05",
+     "hangul": "góry",
+     "romanization": "GOU-ry",
+     "french": "les montagnes",
+     "level": 2
+    },
+    {
+     "id": "u08_v06",
+     "hangul": "chodzić po górach",
+     "romanization": "KHO-djitch po GOU-rakh",
+     "french": "faire de la randonnée",
+     "level": 2
+    },
+    {
+     "id": "u08_v07",
+     "hangul": "oscypek",
+     "romanization": "o-STSY-pèk",
+     "french": "le fromage fumé des montagnes",
+     "level": 2
+    },
+    {
+     "id": "u08_v08",
+     "hangul": "na początku",
+     "romanization": "na po-TCHONT-kou",
+     "french": "au début",
+     "level": 2
+    },
+    {
+     "id": "u08_v09",
+     "hangul": "padało",
+     "romanization": "pa-DA-wo",
+     "french": "il pleuvait",
+     "level": 2
+    },
+    {
+     "id": "u08_v10",
+     "hangul": "słonecznie",
+     "romanization": "swo-NÈTCH-gnè",
+     "french": "ensoleillé",
+     "level": 2
+    },
+    {
+     "id": "u08_v11",
+     "hangul": "trudno",
+     "romanization": "TROUD-no",
+     "french": "c'est difficile",
+     "level": 2
+    },
+    {
+     "id": "u08_v12",
+     "hangul": "widok",
+     "romanization": "VI-dok",
+     "french": "la vue",
+     "level": 2
+    },
+    {
+     "id": "u08_v13",
+     "hangul": "niesamowity",
+     "romanization": "gnè-ssa-mo-VI-ty",
+     "french": "incroyable",
+     "level": 2
+    },
+    {
+     "id": "u08_v14",
+     "hangul": "zazdroszczę",
+     "romanization": "za-ZDRO-chtchè",
+     "french": "je t'envie",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": "u09",
+   "number": 9,
+   "titleKo": "Co ci jest?",
+   "titleFr": "Qu'est-ce que tu as ?",
+   "level": 2,
+   "grammar": "boleć · musieć · conseils",
+   "situation": "Julia se sent mal ; son colocataire Michał s'inquiète.",
+   "lines": [
+    {
+     "speaker": "Michał",
+     "ko": "Julia, źle wyglądasz. Co ci jest?",
+     "fr": "Julia, tu n'as pas l'air bien. Qu'est-ce que tu as ?"
+    },
+    {
+     "speaker": "Julia",
+     "ko": "Boli mnie głowa i gardło. Chyba mam gorączkę.",
+     "fr": "J'ai mal à la tête et à la gorge. Je crois que j'ai de la fièvre."
+    },
+    {
+     "speaker": "Michał",
+     "ko": "Musisz iść do lekarza.",
+     "fr": "Tu dois aller chez le médecin."
+    },
+    {
+     "speaker": "Julia",
+     "ko": "Nie mam siły. Może jutro.",
+     "fr": "Je n'ai pas la force. Peut-être demain."
+    },
+    {
+     "speaker": "Michał",
+     "ko": "To połóż się. Zrobię ci herbatę z miodem i z cytryną.",
+     "fr": "Alors allonge-toi. Je vais te faire un thé au miel et au citron."
+    },
+    {
+     "speaker": "Julia",
+     "ko": "Dziękuję, jesteś kochany.",
+     "fr": "Merci, tu es adorable."
+    },
+    {
+     "speaker": "Michał",
+     "ko": "I nie powinnaś jutro iść do pracy.",
+     "fr": "Et tu ne devrais pas aller au travail demain."
+    },
+    {
+     "speaker": "Julia",
+     "ko": "Masz rację. Zadzwonię do szefowej.",
+     "fr": "Tu as raison. J'appellerai ma cheffe."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Co boli Julię?",
+     "answer": "Głowa i gardło.",
+     "wrong": [
+      "Brzuch.",
+      "Noga."
+     ],
+     "why": "« Boli mnie głowa i gardło »."
+    },
+    {
+     "question": "Co radzi Michał najpierw?",
+     "answer": "Iść do lekarza.",
+     "wrong": [
+      "Iść do pracy.",
+      "Pić kawę."
+     ],
+     "why": "« Musisz iść do lekarza »."
+    },
+    {
+     "question": "Co zrobi Michał?",
+     "answer": "Herbatę z miodem.",
+     "wrong": [
+      "Obiad.",
+      "Kawę."
+     ],
+     "why": "« Zrobię ci herbatę z miodem »."
+    },
+    {
+     "question": "Do kogo zadzwoni Julia?",
+     "answer": "Do szefowej.",
+     "wrong": [
+      "Do lekarza.",
+      "Do mamy."
+     ],
+     "why": "« Zadzwonię do szefowej »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Boleć",
+     "body": "La partie du corps est le sujet, la personne à l'accusatif : boli mnie głowa (la tête me fait mal). Au pluriel : bolą mnie nogi."
+    },
+    {
+     "title": "Musieć",
+     "body": "Muszę, musisz, musi + infinitif : musisz iść do lekarza."
+    },
+    {
+     "title": "Le conseil",
+     "body": "Powinien (homme), powinna (femme) + infinitif : powinnaś odpocząć (tu devrais te reposer)."
+    }
+   ],
+   "drills": [
+    {
+     "question": "___ mnie głowa.",
+     "answer": "Boli",
+     "wrong": [
+      "Bolą",
+      "Bolę"
+     ],
+     "why": "Głowa est singulier : boli.",
+     "translation": "J'ai mal à la tête."
+    },
+    {
+     "question": "___ mnie nogi.",
+     "answer": "Bolą",
+     "wrong": [
+      "Boli",
+      "Bolę"
+     ],
+     "why": "Nogi est pluriel : bolą.",
+     "translation": "J'ai mal aux jambes."
+    },
+    {
+     "question": "Ty ___ iść do lekarza.",
+     "answer": "musisz",
+     "wrong": [
+      "muszę",
+      "musi"
+     ],
+     "why": "Ty : musisz.",
+     "translation": "Tu dois aller chez le médecin."
+    },
+    {
+     "question": "Herbata z ___ (miód).",
+     "answer": "miodem",
+     "wrong": [
+      "miód",
+      "miodu"
+     ],
+     "why": "Z = avec : instrumental.",
+     "translation": "Thé au miel."
+    },
+    {
+     "question": "Julia ___ odpocząć.",
+     "answer": "powinna",
+     "wrong": [
+      "powinien",
+      "powinnam"
+     ],
+     "why": "Femme, 3e personne : powinna.",
+     "translation": "Julia devrait se reposer."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u09_v01",
+     "hangul": "co ci jest?",
+     "romanization": "tso tchi yèst ?",
+     "french": "qu'est-ce que tu as ?",
+     "level": 2
+    },
+    {
+     "id": "u09_v02",
+     "hangul": "źle wyglądasz",
+     "romanization": "jlè vy-GLON-dach",
+     "french": "tu as mauvaise mine",
+     "level": 2
+    },
+    {
+     "id": "u09_v03",
+     "hangul": "boli mnie głowa",
+     "romanization": "BO-li mgnè GWO-va",
+     "french": "j'ai mal à la tête",
+     "level": 2
+    },
+    {
+     "id": "u09_v04",
+     "hangul": "gardło",
+     "romanization": "GAR-dwo",
+     "french": "la gorge",
+     "level": 2
+    },
+    {
+     "id": "u09_v05",
+     "hangul": "gorączka",
+     "romanization": "go-RONTCH-ka",
+     "french": "la fièvre",
+     "level": 2
+    },
+    {
+     "id": "u09_v06",
+     "hangul": "musieć",
+     "romanization": "MOU-chètch",
+     "french": "devoir",
+     "level": 2
+    },
+    {
+     "id": "u09_v07",
+     "hangul": "iść do lekarza",
+     "romanization": "ichtch do lè-KA-ja",
+     "french": "aller chez le médecin",
+     "level": 2
+    },
+    {
+     "id": "u09_v08",
+     "hangul": "siła",
+     "romanization": "CHI-wa",
+     "french": "la force",
+     "level": 2
+    },
+    {
+     "id": "u09_v09",
+     "hangul": "położyć się",
+     "romanization": "po-WO-jytch chè",
+     "french": "s'allonger",
+     "level": 2
+    },
+    {
+     "id": "u09_v10",
+     "hangul": "herbata z miodem",
+     "romanization": "khèr-BA-ta z MIO-dèmm",
+     "french": "le thé au miel",
+     "level": 2
+    },
+    {
+     "id": "u09_v11",
+     "hangul": "cytryna",
+     "romanization": "tsy-TRY-na",
+     "french": "le citron",
+     "level": 2
+    },
+    {
+     "id": "u09_v12",
+     "hangul": "powinien",
+     "romanization": "po-VI-gnènn",
+     "french": "il devrait",
+     "level": 2
+    },
+    {
+     "id": "u09_v13",
+     "hangul": "masz rację",
+     "romanization": "mach RA-tsyè",
+     "french": "tu as raison",
+     "level": 2
+    },
+    {
+     "id": "u09_v14",
+     "hangul": "zadzwonić",
+     "romanization": "za-DZVO-nitch",
+     "french": "appeler",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "number": 10,
+   "titleKo": "Kiedyś i dziś",
+   "titleFr": "Autrefois et aujourd'hui",
+   "level": 2,
+   "grammar": "passé imperfectif · habitudes passées",
+   "situation": "La babcia montre à sa petite-fille Emma le village de son enfance, en Mazurie.",
+   "lines": [
+    {
+     "speaker": "Babcia",
+     "ko": "Widzisz ten dom? Tu mieszkałam, kiedy byłam mała.",
+     "fr": "Tu vois cette maison ? J'habitais ici quand j'étais petite."
+    },
+    {
+     "speaker": "Emma",
+     "ko": "Naprawdę? Jak tu wtedy było?",
+     "fr": "Vraiment ? C'était comment ici à l'époque ?"
+    },
+    {
+     "speaker": "Babcia",
+     "ko": "Było bardzo spokojnie. Nie było samochodów, ludzie jeździli na rowerach.",
+     "fr": "C'était très calme. Il n'y avait pas de voitures, les gens circulaient à vélo."
+    },
+    {
+     "speaker": "Emma",
+     "ko": "A co robiłaś po szkole?",
+     "fr": "Et que faisais-tu après l'école ?"
+    },
+    {
+     "speaker": "Babcia",
+     "ko": "Pomagałam rodzicom w gospodarstwie, a latem pływałam w jeziorze.",
+     "fr": "J'aidais mes parents à la ferme, et l'été je nageais dans le lac."
+    },
+    {
+     "speaker": "Emma",
+     "ko": "Nie miałaś telefonu?",
+     "fr": "Tu n'avais pas de téléphone ?"
+    },
+    {
+     "speaker": "Babcia",
+     "ko": "Nie! Pisaliśmy listy. Kiedyś wszystko było prostsze.",
+     "fr": "Non ! Nous écrivions des lettres. Autrefois, tout était plus simple."
+    },
+    {
+     "speaker": "Emma",
+     "ko": "Ale dzisiaj możemy rozmawiać przez wideo, babciu!",
+     "fr": "Mais aujourd'hui on peut parler en vidéo, mamie !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Gdzie mieszkała babcia, kiedy była mała?",
+     "answer": "W tym domu.",
+     "wrong": [
+      "W Warszawie.",
+      "W Gdańsku."
+     ],
+     "why": "« Tu mieszkałam, kiedy byłam mała »."
+    },
+    {
+     "question": "Jak jeździli ludzie?",
+     "answer": "Na rowerach.",
+     "wrong": [
+      "Samochodami.",
+      "Autobusem."
+     ],
+     "why": "« Ludzie jeździli na rowerach »."
+    },
+    {
+     "question": "Co robiła babcia latem?",
+     "answer": "Pływała w jeziorze.",
+     "wrong": [
+      "Jeździła na nartach.",
+      "Pisała listy."
+     ],
+     "why": "« Latem pływałam w jeziorze »."
+    },
+    {
+     "question": "Jak kiedyś komunikowali się ludzie?",
+     "answer": "Pisali listy.",
+     "wrong": [
+      "Dzwonili.",
+      "Rozmawiali przez wideo."
+     ],
+     "why": "« Pisaliśmy listy »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "L'habitude passée",
+     "body": "Le passé des verbes imperfectifs raconte ce qui se faisait souvent : pływałam (je nageais), pisaliśmy (nous écrivions)."
+    },
+    {
+     "title": "Nie było + génitif",
+     "body": "Il n'y avait pas : nie było samochodów. Au présent : nie ma samochodów."
+    },
+    {
+     "title": "Le vocatif",
+     "body": "On interpelle : babcia → babciu!, mama → mamo!"
+    }
+   ],
+   "drills": [
+    {
+     "question": "Kiedy byłam mała, ___ na wsi. (mieszkać)",
+     "answer": "mieszkałam",
+     "wrong": [
+      "mieszkałem",
+      "mieszkała"
+     ],
+     "why": "Femme, ja : -łam.",
+     "translation": "Quand j'étais petite, j'habitais à la campagne."
+    },
+    {
+     "question": "Kiedyś nie ___ internetu.",
+     "answer": "było",
+     "wrong": [
+      "był",
+      "jest"
+     ],
+     "why": "Nie było + génitif.",
+     "translation": "Autrefois, il n'y avait pas internet."
+    },
+    {
+     "question": "Ludzie ___ listy. (pisać)",
+     "answer": "pisali",
+     "wrong": [
+      "pisały",
+      "pisał"
+     ],
+     "why": "Ludzie (personnes) : -li.",
+     "translation": "Les gens écrivaient des lettres."
+    },
+    {
+     "question": "Latem ___ w jeziorze. (pływać, ja, femme)",
+     "answer": "pływałam",
+     "wrong": [
+      "pływałem",
+      "pływała"
+     ],
+     "why": "Femme : -łam.",
+     "translation": "L'été, je nageais dans le lac."
+    },
+    {
+     "question": "Dziękuję, ___!",
+     "answer": "babciu",
+     "wrong": [
+      "babcia",
+      "babcię"
+     ],
+     "why": "Vocatif : babciu.",
+     "translation": "Merci, mamie !"
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u10_v01",
+     "hangul": "kiedyś",
+     "romanization": "KIÈ-dych",
+     "french": "autrefois",
+     "level": 2
+    },
+    {
+     "id": "u10_v02",
+     "hangul": "dzisiaj",
+     "romanization": "DJI-chay",
+     "french": "aujourd'hui",
+     "level": 2
+    },
+    {
+     "id": "u10_v03",
+     "hangul": "wtedy",
+     "romanization": "FTÈ-dy",
+     "french": "à l'époque",
+     "level": 2
+    },
+    {
+     "id": "u10_v04",
+     "hangul": "spokojnie",
+     "romanization": "spo-KOY-gnè",
+     "french": "calme",
+     "level": 2
+    },
+    {
+     "id": "u10_v05",
+     "hangul": "wieś",
+     "romanization": "vièch",
+     "french": "le village",
+     "level": 2
+    },
+    {
+     "id": "u10_v06",
+     "hangul": "gospodarstwo",
+     "romanization": "go-spo-DARST-fo",
+     "french": "la ferme",
+     "level": 2
+    },
+    {
+     "id": "u10_v07",
+     "hangul": "pomagać",
+     "romanization": "po-MA-gatch",
+     "french": "aider",
+     "level": 2
+    },
+    {
+     "id": "u10_v08",
+     "hangul": "latem",
+     "romanization": "LA-tèmm",
+     "french": "en été",
+     "level": 2
+    },
+    {
+     "id": "u10_v09",
+     "hangul": "pływać",
+     "romanization": "PWY-vatch",
+     "french": "nager",
+     "level": 2
+    },
+    {
+     "id": "u10_v10",
+     "hangul": "jezioro",
+     "romanization": "yè-JO-ro",
+     "french": "le lac",
+     "level": 2
+    },
+    {
+     "id": "u10_v11",
+     "hangul": "list",
+     "romanization": "list",
+     "french": "la lettre",
+     "level": 2
+    },
+    {
+     "id": "u10_v12",
+     "hangul": "prostszy",
+     "romanization": "PROST-chy",
+     "french": "plus simple",
+     "level": 2
+    },
+    {
+     "id": "u10_v13",
+     "hangul": "rozmawiać",
+     "romanization": "roz-MA-viatch",
+     "french": "parler, discuter",
+     "level": 2
+    },
+    {
+     "id": "u10_v14",
+     "hangul": "wnuczka",
+     "romanization": "VNOUTCH-ka",
+     "french": "la petite-fille",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": "u11",
+   "number": 11,
+   "titleKo": "Szukam mieszkania",
+   "titleFr": "Je cherche un appartement",
+   "level": 2,
+   "grammar": "comparatifs · superlatifs · descriptions",
+   "situation": "Bartek hésite entre deux appartements et demande conseil à Anna.",
+   "lines": [
+    {
+     "speaker": "Bartek",
+     "ko": "Anna, pomóż mi. Mam dwa mieszkania do wyboru.",
+     "fr": "Anna, aide-moi. J'ai deux appartements au choix."
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Jakie są?",
+     "fr": "Comment sont-ils ?"
+    },
+    {
+     "speaker": "Bartek",
+     "ko": "Pierwsze jest w centrum. Jest mniejsze, ale bliżej pracy.",
+     "fr": "Le premier est dans le centre. Il est plus petit, mais plus près du travail."
+    },
+    {
+     "speaker": "Anna",
+     "ko": "A drugie?",
+     "fr": "Et le deuxième ?"
+    },
+    {
+     "speaker": "Bartek",
+     "ko": "Drugie jest większe i tańsze, ale daleko, na osiedlu.",
+     "fr": "Le deuxième est plus grand et moins cher, mais loin, dans une cité."
+    },
+    {
+     "speaker": "Anna",
+     "ko": "Które jest jaśniejsze?",
+     "fr": "Lequel est le plus lumineux ?"
+    },
+    {
+     "speaker": "Bartek",
+     "ko": "Drugie. Ma duży balkon. To najładniejsze mieszkanie, jakie widziałem.",
+     "fr": "Le deuxième. Il a un grand balcon. C'est le plus bel appartement que j'aie vu."
+    },
+    {
+     "speaker": "Anna",
+     "ko": "To weź drugie! Kupisz rower i będziesz zdrowszy.",
+     "fr": "Alors prends le deuxième ! Tu achèteras un vélo et tu seras en meilleure santé."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Gdzie jest pierwsze mieszkanie?",
+     "answer": "W centrum.",
+     "wrong": [
+      "Na osiedlu.",
+      "Za miastem."
+     ],
+     "why": "« Pierwsze jest w centrum »."
+    },
+    {
+     "question": "Które mieszkanie jest tańsze?",
+     "answer": "Drugie.",
+     "wrong": [
+      "Pierwsze.",
+      "Oba tak samo."
+     ],
+     "why": "« Drugie jest większe i tańsze »."
+    },
+    {
+     "question": "Co ma drugie mieszkanie?",
+     "answer": "Duży balkon.",
+     "wrong": [
+      "Ogród.",
+      "Garaż."
+     ],
+     "why": "« Ma duży balkon »."
+    },
+    {
+     "question": "Co radzi Anna?",
+     "answer": "Wziąć drugie mieszkanie.",
+     "wrong": [
+      "Wziąć pierwsze mieszkanie.",
+      "Szukać dalej."
+     ],
+     "why": "« To weź drugie! »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Le comparatif",
+     "body": "-szy / -ejszy : tani → tańszy, jasny → jaśniejszy. Irréguliers : duży → większy, mały → mniejszy, dobry → lepszy."
+    },
+    {
+     "title": "Le superlatif",
+     "body": "Naj- + comparatif : najtańszy, najładniejszy, największy."
+    },
+    {
+     "title": "Les adverbes",
+     "body": "Blisko → bliżej (plus près), daleko → dalej (plus loin)."
+    }
+   ],
+   "drills": [
+    {
+     "question": "To mieszkanie jest ___ (duży).",
+     "answer": "większe",
+     "wrong": [
+      "duższe",
+      "bardziej duże"
+     ],
+     "why": "Irrégulier : większy.",
+     "translation": "Cet appartement est plus grand."
+    },
+    {
+     "question": "Pierwsze jest ___ (tani) niż drugie.",
+     "answer": "tańsze",
+     "wrong": [
+      "tanie",
+      "najtańsze"
+     ],
+     "why": "Comparatif neutre : tańsze.",
+     "translation": "Le premier est moins cher que le deuxième."
+    },
+    {
+     "question": "To ___ (ładny) mieszkanie w mieście.",
+     "answer": "najładniejsze",
+     "wrong": [
+      "ładniejsze",
+      "ładne"
+     ],
+     "why": "Superlatif : naj-.",
+     "translation": "C'est le plus bel appartement de la ville."
+    },
+    {
+     "question": "Mieszkam ___ pracy niż ty.",
+     "answer": "bliżej",
+     "wrong": [
+      "blisko",
+      "najbliżej"
+     ],
+     "why": "Comparatif de blisko.",
+     "translation": "J'habite plus près du travail que toi."
+    },
+    {
+     "question": "Kraków jest mniejszy ___ Warszawa.",
+     "answer": "niż",
+     "wrong": [
+      "jak",
+      "od"
+     ],
+     "why": "Niż + nominatif.",
+     "translation": "Cracovie est plus petite que Varsovie."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u11_v01",
+     "hangul": "szukać",
+     "romanization": "CHOU-katch",
+     "french": "chercher",
+     "level": 2
+    },
+    {
+     "id": "u11_v02",
+     "hangul": "mieszkanie",
+     "romanization": "miè-CHKA-gnè",
+     "french": "l'appartement",
+     "level": 2
+    },
+    {
+     "id": "u11_v03",
+     "hangul": "do wyboru",
+     "romanization": "do vy-BO-rou",
+     "french": "au choix",
+     "level": 2
+    },
+    {
+     "id": "u11_v04",
+     "hangul": "mniejszy",
+     "romanization": "MGNÈY-chy",
+     "french": "plus petit",
+     "level": 2
+    },
+    {
+     "id": "u11_v05",
+     "hangul": "większy",
+     "romanization": "VIÈNK-chy",
+     "french": "plus grand",
+     "level": 2
+    },
+    {
+     "id": "u11_v06",
+     "hangul": "tańszy",
+     "romanization": "TAGN-chy",
+     "french": "moins cher",
+     "level": 2
+    },
+    {
+     "id": "u11_v07",
+     "hangul": "bliżej",
+     "romanization": "BLI-jèy",
+     "french": "plus près",
+     "level": 2
+    },
+    {
+     "id": "u11_v08",
+     "hangul": "daleko",
+     "romanization": "da-LÈ-ko",
+     "french": "loin",
+     "level": 2
+    },
+    {
+     "id": "u11_v09",
+     "hangul": "osiedle",
+     "romanization": "o-CHÈ-dlè",
+     "french": "la cité, le quartier résidentiel",
+     "level": 2
+    },
+    {
+     "id": "u11_v10",
+     "hangul": "jasny",
+     "romanization": "YAS-ny",
+     "french": "lumineux, clair",
+     "level": 2
+    },
+    {
+     "id": "u11_v11",
+     "hangul": "balkon",
+     "romanization": "BAL-konn",
+     "french": "le balcon",
+     "level": 2
+    },
+    {
+     "id": "u11_v12",
+     "hangul": "najładniejszy",
+     "romanization": "nay-wad-GNÈY-chy",
+     "french": "le plus beau",
+     "level": 2
+    },
+    {
+     "id": "u11_v13",
+     "hangul": "zdrowszy",
+     "romanization": "ZDROF-chy",
+     "french": "en meilleure santé",
+     "level": 2
+    },
+    {
+     "id": "u11_v14",
+     "hangul": "pomóż mi",
+     "romanization": "PO-mouch mi",
+     "french": "aide-moi",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "id": "u12",
+   "number": 12,
+   "titleKo": "Czy byłeś kiedyś w…?",
+   "titleFr": "Es-tu déjà allé à… ?",
+   "level": 2,
+   "grammar": "passé · expériences · już / jeszcze nie / nigdy",
+   "situation": "Dans une auberge de jeunesse de Gdańsk, deux voyageurs font connaissance.",
+   "lines": [
+    {
+     "speaker": "Karolina",
+     "ko": "Cześć! Ty też tu nocujesz? Skąd jesteś?",
+     "fr": "Salut ! Tu dors ici aussi ? D'où viens-tu ?"
+    },
+    {
+     "speaker": "Lucas",
+     "ko": "Jestem z Belgii. Podróżuję po Polsce od miesiąca.",
+     "fr": "Je viens de Belgique. Je voyage en Pologne depuis un mois."
+    },
+    {
+     "speaker": "Karolina",
+     "ko": "Byłeś już w Krakowie?",
+     "fr": "Tu es déjà allé à Cracovie ?"
+    },
+    {
+     "speaker": "Lucas",
+     "ko": "Tak, byłem tam dwa razy. A ty?",
+     "fr": "Oui, j'y suis allé deux fois. Et toi ?"
+    },
+    {
+     "speaker": "Karolina",
+     "ko": "Ja jeszcze nigdy nie byłam w Krakowie, ale znam dobrze Wrocław.",
+     "fr": "Moi, je ne suis encore jamais allée à Cracovie, mais je connais bien Wrocław."
+    },
+    {
+     "speaker": "Lucas",
+     "ko": "Czy jadłaś już pierogi z jagodami?",
+     "fr": "Tu as déjà mangé des pierogi aux myrtilles ?"
+    },
+    {
+     "speaker": "Karolina",
+     "ko": "Jeszcze nie. Są dobre?",
+     "fr": "Pas encore. Ils sont bons ?"
+    },
+    {
+     "speaker": "Lucas",
+     "ko": "Są pyszne! Jutro idę do baru mlecznego. Chodź ze mną!",
+     "fr": "Ils sont délicieux ! Demain je vais au bar à lait. Viens avec moi !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Skąd jest Lucas?",
+     "answer": "Z Belgii.",
+     "wrong": [
+      "Z Francji.",
+      "Z Polski."
+     ],
+     "why": "« Jestem z Belgii »."
+    },
+    {
+     "question": "Ile razy Lucas był w Krakowie?",
+     "answer": "Dwa razy.",
+     "wrong": [
+      "Raz.",
+      "Nigdy."
+     ],
+     "why": "« Byłem tam dwa razy »."
+    },
+    {
+     "question": "Czy Karolina była w Krakowie?",
+     "answer": "Nie, nigdy.",
+     "wrong": [
+      "Tak, raz.",
+      "Tak, często."
+     ],
+     "why": "« Ja jeszcze nigdy nie byłam w Krakowie »."
+    },
+    {
+     "question": "Dokąd Lucas idzie jutro?",
+     "answer": "Do baru mlecznego.",
+     "wrong": [
+      "Do muzeum.",
+      "Na dworzec."
+     ],
+     "why": "« Jutro idę do baru mlecznego »."
+    }
+   ],
+   "rules": [
+    {
+     "title": "Raconter une expérience",
+     "body": "Le passé suffit : byłem w Krakowie (je suis déjà allé à Cracovie). Już = déjà."
+    },
+    {
+     "title": "Jamais, pas encore",
+     "body": "Nigdy nie + verbe (double négation) : nigdy nie byłam. Jeszcze nie = pas encore."
+    },
+    {
+     "title": "Combien de fois",
+     "body": "Raz (une fois), dwa razy, trzy razy, pięć razy."
+    }
+   ],
+   "drills": [
+    {
+     "question": "Czy ___ już w Krakowie? (być, ty, homme)",
+     "answer": "byłeś",
+     "wrong": [
+      "byłaś",
+      "był"
+     ],
+     "why": "Homme, ty : byłeś.",
+     "translation": "Es-tu déjà allé à Cracovie ?"
+    },
+    {
+     "question": "Nigdy ___ byłam w Gdańsku.",
+     "answer": "nie",
+     "wrong": [
+      "już",
+      "też"
+     ],
+     "why": "Nigdy + nie : double négation.",
+     "translation": "Je ne suis jamais allée à Gdańsk."
+    },
+    {
+     "question": "Byłem tam dwa ___.",
+     "answer": "razy",
+     "wrong": [
+      "raz",
+      "razów"
+     ],
+     "why": "Avec 2-4 : razy.",
+     "translation": "J'y suis allé deux fois."
+    },
+    {
+     "question": "Czy ___ już pierogi? (jeść, ty, femme)",
+     "answer": "jadłaś",
+     "wrong": [
+      "jadłeś",
+      "jadła"
+     ],
+     "why": "Femme, ty : jadłaś.",
+     "translation": "As-tu déjà mangé des pierogi ?"
+    },
+    {
+     "question": "Podróżuję po Polsce ___ miesiąca.",
+     "answer": "od",
+     "wrong": [
+      "do",
+      "przez"
+     ],
+     "why": "Od + génitif = depuis.",
+     "translation": "Je voyage en Pologne depuis un mois."
+    }
+   ],
+   "vocab": [
+    {
+     "id": "u12_v01",
+     "hangul": "nocować",
+     "romanization": "no-TSO-vatch",
+     "french": "passer la nuit",
+     "level": 2
+    },
+    {
+     "id": "u12_v02",
+     "hangul": "podróżować",
+     "romanization": "po-drou-JO-vatch",
+     "french": "voyager",
+     "level": 2
+    },
+    {
+     "id": "u12_v03",
+     "hangul": "od miesiąca",
+     "romanization": "ot miè-CHON-tsa",
+     "french": "depuis un mois",
+     "level": 2
+    },
+    {
+     "id": "u12_v04",
+     "hangul": "już",
+     "romanization": "youch",
+     "french": "déjà",
+     "level": 2
+    },
+    {
+     "id": "u12_v05",
+     "hangul": "jeszcze nie",
+     "romanization": "YÈ-chtchè gnè",
+     "french": "pas encore",
+     "level": 2
+    },
+    {
+     "id": "u12_v06",
+     "hangul": "nigdy",
+     "romanization": "NIG-dy",
+     "french": "jamais",
+     "level": 2
+    },
+    {
+     "id": "u12_v07",
+     "hangul": "dwa razy",
+     "romanization": "dva RA-zy",
+     "french": "deux fois",
+     "level": 2
+    },
+    {
+     "id": "u12_v08",
+     "hangul": "znać",
+     "romanization": "znatch",
+     "french": "connaître",
+     "level": 2
+    },
+    {
+     "id": "u12_v09",
+     "hangul": "pierogi z jagodami",
+     "romanization": "piè-RO-gui z ya-go-DA-mi",
+     "french": "les pierogi aux myrtilles",
+     "level": 2
+    },
+    {
+     "id": "u12_v10",
+     "hangul": "pyszny",
+     "romanization": "PYCH-ny",
+     "french": "délicieux",
+     "level": 2
+    },
+    {
+     "id": "u12_v11",
+     "hangul": "bar mleczny",
+     "romanization": "bar MLÈTCH-ny",
+     "french": "le bar à lait",
+     "level": 2
+    },
+    {
+     "id": "u12_v12",
+     "hangul": "chodź ze mną",
+     "romanization": "khotch zè mnon",
+     "french": "viens avec moi",
+     "level": 2
+    },
+    {
+     "id": "u12_v13",
+     "hangul": "schronisko młodzieżowe",
+     "romanization": "skhro-NI-sko mwo-djè-JO-vè",
+     "french": "l'auberge de jeunesse",
+     "level": 2
+    },
+    {
+     "id": "u12_v14",
+     "hangul": "kiedyś",
+     "romanization": "KIÈ-dych",
+     "french": "un jour, déjà (dans une question)",
+     "level": 2
+    }
+   ]
+  }
+ ]
+}

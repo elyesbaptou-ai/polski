@@ -1,0 +1,1664 @@
+{
+ "lessons": [
+  {
+   "id": "gender",
+   "title": "Le genre, sans article",
+   "category": "Bases de la phrase",
+   "level": 1,
+   "summary": "Pas d'article : la terminaison dit si le nom est masculin, féminin ou neutre.",
+   "sections": [
+    {
+     "title": "Pas d'article",
+     "body": "Le polonais n'a ni « le » ni « un » : kot veut dire « le chat » ou « un chat ». Le contexte suffit."
+    },
+    {
+     "title": "Trois genres",
+     "body": "Masculin : le nom finit le plus souvent par une consonne (dom, kot, stół).\nFéminin : le nom finit le plus souvent par -a (kawa, mama, szkoła), parfois par une consonne douce ou -ść (noc, miłość).\nNeutre : le nom finit par -o, -e, -ę ou -um (okno, morze, imię, muzeum)."
+    },
+    {
+     "title": "Les pièges",
+     "body": "Quelques noms d'hommes finissent par -a mais restent masculins : tata, kolega, mężczyzna, kierowca."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "To jest kot.",
+     "roman": "to yèst kot",
+     "fr": "C'est un chat."
+    },
+    {
+     "ko": "Kawa jest gorąca.",
+     "roman": "KA-va yèst go-RON-tsa",
+     "fr": "Le café est chaud."
+    },
+    {
+     "ko": "Okno jest otwarte.",
+     "roman": "OK-no yèst ot-FAR-tè",
+     "fr": "La fenêtre est ouverte."
+    },
+    {
+     "ko": "Mój tata jest wysoki.",
+     "roman": "mouy TA-ta yèst vy-SSO-ki",
+     "fr": "Mon père est grand."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Quel est le genre de « szkoła » ?",
+     "answer": "féminin",
+     "wrong": [
+      "masculin",
+      "neutre"
+     ],
+     "why": "Les noms en -a sont en général féminins."
+    },
+    {
+     "question": "Quel est le genre de « okno » ?",
+     "answer": "neutre",
+     "wrong": [
+      "féminin",
+      "masculin"
+     ],
+     "why": "Les noms en -o sont neutres."
+    },
+    {
+     "question": "« Kolega » est…",
+     "answer": "masculin",
+     "wrong": [
+      "féminin",
+      "neutre"
+     ],
+     "why": "Il désigne un homme : masculin malgré le -a."
+    }
+   ]
+  },
+  {
+   "id": "byc",
+   "title": "Le verbe być",
+   "category": "Verbes essentiels",
+   "level": 1,
+   "summary": "Être : jestem, jesteś, jest, jesteśmy, jesteście, są.",
+   "sections": [
+    {
+     "title": "Le présent",
+     "body": "ja jestem, ty jesteś, on / ona / ono jest, my jesteśmy, wy jesteście, oni / one są.\nOn omet souvent le pronom : la terminaison suffit. Jestem z Francji = je viens de France."
+    },
+    {
+     "title": "Être + nom de métier",
+     "body": "Après być, un nom se met à l'instrumental : jestem studentem, ona jest lekarką. Avec un adjectif seul, pas de changement : jestem zmęczony."
+    },
+    {
+     "title": "To jest",
+     "body": "Pour présenter : to jest + nominatif. To jest mój dom (c'est ma maison)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Jestem Francuzem.",
+     "roman": "YÈ-stèmm frann-TSOU-zèmm",
+     "fr": "Je suis français."
+    },
+    {
+     "ko": "Gdzie jesteś?",
+     "roman": "gdjè YÈ-stèch ?",
+     "fr": "Où es-tu ?"
+    },
+    {
+     "ko": "To jest moja siostra.",
+     "roman": "to yèst MO-ya CHO-stra",
+     "fr": "C'est ma sœur."
+    },
+    {
+     "ko": "Oni są w domu.",
+     "roman": "O-ni son v DO-mou",
+     "fr": "Ils sont à la maison."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "My ___ z Belgii.",
+     "answer": "jesteśmy",
+     "wrong": [
+      "jesteście",
+      "są"
+     ],
+     "why": "My (nous) : jesteśmy."
+    },
+    {
+     "question": "Ty ___ zmęczony?",
+     "answer": "jesteś",
+     "wrong": [
+      "jest",
+      "jestem"
+     ],
+     "why": "Ty (tu) : jesteś."
+    },
+    {
+     "question": "Oni ___ studentami.",
+     "answer": "są",
+     "wrong": [
+      "jest",
+      "jesteście"
+     ],
+     "why": "Oni (ils) : są."
+    }
+   ]
+  },
+  {
+   "id": "present",
+   "title": "Les trois conjugaisons du présent",
+   "category": "Verbes essentiels",
+   "level": 1,
+   "summary": "-m / -sz (czytam), -ę / -isz (mówię), -ę / -esz (piszę).",
+   "sections": [
+    {
+     "title": "Groupe en -am, -asz",
+     "body": "czytać : czytam, czytasz, czyta, czytamy, czytacie, czytają. Comme lui : mieszkać, słuchać, pytać, mieć (mam)."
+    },
+    {
+     "title": "Groupe en -ę, -isz / -ysz",
+     "body": "mówić : mówię, mówisz, mówi, mówimy, mówicie, mówią. Comme lui : robić, lubić, uczyć się (uczę, uczysz)."
+    },
+    {
+     "title": "Groupe en -ę, -esz",
+     "body": "pisać : piszę, piszesz, pisze, piszemy, piszecie, piszą. Les verbes en -ować en font partie : pracować → pracuję, pracujesz."
+    },
+    {
+     "title": "L'astuce",
+     "body": "Retiens la forme ja, la forme ty et la forme oni : les autres s'en déduisent."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Czytam książkę.",
+     "roman": "TCHY-tamm KCHON-chkè",
+     "fr": "Je lis un livre."
+    },
+    {
+     "ko": "Mówisz po polsku?",
+     "roman": "MOU-vich po POL-skou ?",
+     "fr": "Tu parles polonais ?"
+    },
+    {
+     "ko": "Pracujemy w Warszawie.",
+     "roman": "pra-tsou-YÈ-my v var-CHA-viè",
+     "fr": "Nous travaillons à Varsovie."
+    },
+    {
+     "ko": "Oni mieszkają w Gdańsku.",
+     "roman": "O-ni miè-CHKA-yon v GDAGN-skou",
+     "fr": "Ils habitent à Gdańsk."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Ja ___ (pracować) w biurze.",
+     "answer": "pracuję",
+     "wrong": [
+      "pracuje",
+      "pracować"
+     ],
+     "why": "-ować devient -uję pour ja."
+    },
+    {
+     "question": "Ty ___ (mówić) po francusku.",
+     "answer": "mówisz",
+     "wrong": [
+      "mówi",
+      "mówię"
+     ],
+     "why": "Ty : mówisz."
+    },
+    {
+     "question": "Oni ___ (czytać) gazetę.",
+     "answer": "czytają",
+     "wrong": [
+      "czytamy",
+      "czyta"
+     ],
+     "why": "Oni : czytają."
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "title": "Mieć et la négation",
+   "category": "Bases de la phrase",
+   "level": 1,
+   "summary": "Nie devant le verbe ; après nie, le complément passe au génitif.",
+   "sections": [
+    {
+     "title": "Mieć",
+     "body": "mam, masz, ma, mamy, macie, mają. Mam kota = j'ai un chat. L'âge aussi : mam dwadzieścia lat."
+    },
+    {
+     "title": "Nie",
+     "body": "Nie se place juste avant le verbe : nie wiem, nie rozumiem. Les mots négatifs exigent aussi nie : nic nie wiem, nigdy nie piję."
+    },
+    {
+     "title": "Le génitif de négation",
+     "body": "Le complément direct d'un verbe nié se met au génitif : mam samochód → nie mam samochodu ; lubię kawę → nie lubię kawy."
+    },
+    {
+     "title": "Nie ma",
+     "body": "Nie ma + génitif = il n'y a pas : nie ma mleka (il n'y a pas de lait)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Mam brata.",
+     "roman": "mamm BRA-ta",
+     "fr": "J'ai un frère."
+    },
+    {
+     "ko": "Nie mam czasu.",
+     "roman": "gnè mamm TCHA-ssou",
+     "fr": "Je n'ai pas le temps."
+    },
+    {
+     "ko": "Nie ma problemu.",
+     "roman": "gnè ma pro-BLÈ-mou",
+     "fr": "Pas de problème."
+    },
+    {
+     "ko": "Nigdy nie jem mięsa.",
+     "roman": "NIG-dy gnè yèmm MIIN-ssa",
+     "fr": "Je ne mange jamais de viande."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Nie mam ___ (samochód).",
+     "answer": "samochodu",
+     "wrong": [
+      "samochód",
+      "samochodem"
+     ],
+     "why": "Après la négation : génitif."
+    },
+    {
+     "question": "Comment dit-on « je ne sais rien » ?",
+     "answer": "Nic nie wiem.",
+     "wrong": [
+      "Nic wiem.",
+      "Nie wiem coś."
+     ],
+     "why": "Double négation obligatoire : nic + nie."
+    },
+    {
+     "question": "« Il n'y a pas de pain » :",
+     "answer": "Nie ma chleba.",
+     "wrong": [
+      "Nie jest chleb.",
+      "Nie ma chleb."
+     ],
+     "why": "Nie ma + génitif."
+    }
+   ]
+  },
+  {
+   "id": "questions",
+   "title": "Poser des questions",
+   "category": "Bases de la phrase",
+   "level": 1,
+   "summary": "Czy en tête, l'intonation, et les mots interrogatifs.",
+   "sections": [
+    {
+     "title": "Questions oui / non",
+     "body": "On commence par czy, ou on monte simplement la voix : Czy mówisz po polsku? / Mówisz po polsku?"
+    },
+    {
+     "title": "Les mots interrogatifs",
+     "body": "co (quoi), kto (qui), gdzie (où), kiedy (quand), dlaczego (pourquoi), jak (comment), ile (combien), skąd (d'où), dokąd (vers où)."
+    },
+    {
+     "title": "Répondre",
+     "body": "Tak (oui), nie (non). « Pourquoi ? » appelle « bo… » (parce que)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Czy masz czas?",
+     "roman": "tchy mach tchas ?",
+     "fr": "Tu as le temps ?"
+    },
+    {
+     "ko": "Gdzie mieszkasz?",
+     "roman": "gdjè MIÈ-chkach ?",
+     "fr": "Où habites-tu ?"
+    },
+    {
+     "ko": "Dlaczego nie przyszedłeś?",
+     "roman": "dla-TCHÈ-go gnè pchy-CHÈ-dwèch ?",
+     "fr": "Pourquoi n'es-tu pas venu ?"
+    },
+    {
+     "ko": "Ile to kosztuje?",
+     "roman": "I-lè to ko-CHTOU-yè ?",
+     "fr": "Combien ça coûte ?"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« D'où viens-tu ? » :",
+     "answer": "Skąd jesteś?",
+     "wrong": [
+      "Gdzie jesteś?",
+      "Dokąd jesteś?"
+     ],
+     "why": "Skąd = d'où."
+    },
+    {
+     "question": "Pour une question oui / non, on peut commencer par…",
+     "answer": "czy",
+     "wrong": [
+      "co",
+      "kto"
+     ],
+     "why": "Czy annonce une question fermée."
+    },
+    {
+     "question": "« Dlaczego? » veut dire…",
+     "answer": "pourquoi ?",
+     "wrong": [
+      "quand ?",
+      "comment ?"
+     ],
+     "why": "Dlaczego = pourquoi."
+    }
+   ]
+  },
+  {
+   "id": "adjectives",
+   "title": "L'accord des adjectifs",
+   "category": "Bases de la phrase",
+   "level": 1,
+   "summary": "-y / -i (masc.), -a (fém.), -e (neutre).",
+   "sections": [
+    {
+     "title": "Au nominatif singulier",
+     "body": "Masculin : dobry, tani, polski. Féminin : dobra, tania, polska. Neutre : dobre, tanie, polskie."
+    },
+    {
+     "title": "La place",
+     "body": "L'adjectif se met en général avant le nom : duży dom, ładna sukienka. Pour un type ou une catégorie, il peut suivre : język polski."
+    },
+    {
+     "title": "Avec być",
+     "body": "Kawa jest dobra. Dom jest duży. L'adjectif s'accorde toujours avec le nom."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "nowy samochód",
+     "roman": "NO-vy sa-MO-khout",
+     "fr": "une nouvelle voiture"
+    },
+    {
+     "ko": "ładna dziewczyna",
+     "roman": "WAD-na djèf-TCHY-na",
+     "fr": "une jolie fille"
+    },
+    {
+     "ko": "duże miasto",
+     "roman": "DOU-jè MIA-sto",
+     "fr": "une grande ville"
+    },
+    {
+     "ko": "Ten film jest ciekawy.",
+     "roman": "tènn film yèst tchè-KA-vy",
+     "fr": "Ce film est intéressant."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "___ kawa (dobry)",
+     "answer": "dobra",
+     "wrong": [
+      "dobry",
+      "dobre"
+     ],
+     "why": "Kawa est féminin : dobra."
+    },
+    {
+     "question": "___ okno (duży)",
+     "answer": "duże",
+     "wrong": [
+      "duży",
+      "duża"
+     ],
+     "why": "Okno est neutre : duże."
+    },
+    {
+     "question": "Pokój jest ___ (ładny).",
+     "answer": "ładny",
+     "wrong": [
+      "ładna",
+      "ładne"
+     ],
+     "why": "Pokój est masculin."
+    }
+   ]
+  },
+  {
+   "id": "accusative",
+   "title": "L'accusatif : le complément direct",
+   "category": "Les cas",
+   "level": 1,
+   "summary": "Kupuję kawę : le féminin -a devient -ę.",
+   "sections": [
+    {
+     "title": "À quoi il sert",
+     "body": "Le complément direct d'un verbe (kupować, mieć, lubić, widzieć…) se met à l'accusatif."
+    },
+    {
+     "title": "Les terminaisons",
+     "body": "Féminin : -a → -ę (kawa → kawę, siostra → siostrę). Neutre : pas de changement (okno, piwo). Masculin non animé : pas de changement (dom, chleb).\nMasculin animé (personnes, animaux) : comme le génitif, -a (brat → brata, pies → psa)."
+    },
+    {
+     "title": "Les adjectifs",
+     "body": "Féminin : -ą (dobrą kawę). Masculin animé : -ego (dobrego kolegę)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Piję kawę.",
+     "roman": "PI-yè KA-vè",
+     "fr": "Je bois du café."
+    },
+    {
+     "ko": "Mam psa.",
+     "roman": "mamm psa",
+     "fr": "J'ai un chien."
+    },
+    {
+     "ko": "Widzę dom.",
+     "roman": "VI-dzè domm",
+     "fr": "Je vois la maison."
+    },
+    {
+     "ko": "Kocham moją mamę.",
+     "roman": "KO-khamm MO-yon MA-mè",
+     "fr": "J'aime ma maman."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Lubię ___ (herbata).",
+     "answer": "herbatę",
+     "wrong": [
+      "herbata",
+      "herbaty"
+     ],
+     "why": "Féminin à l'accusatif : -ę."
+    },
+    {
+     "question": "Mam ___ (brat).",
+     "answer": "brata",
+     "wrong": [
+      "brat",
+      "bratem"
+     ],
+     "why": "Masculin animé : accusatif en -a."
+    },
+    {
+     "question": "Kupuję ___ (chleb).",
+     "answer": "chleb",
+     "wrong": [
+      "chleba",
+      "chlebem"
+     ],
+     "why": "Masculin non animé : pas de changement."
+    }
+   ]
+  },
+  {
+   "id": "instrumental",
+   "title": "L'instrumental : avec, et le métier",
+   "category": "Les cas",
+   "level": 2,
+   "summary": "Jestem lekarzem, z mamą, autobusem.",
+   "sections": [
+    {
+     "title": "Les terminaisons",
+     "body": "Masculin et neutre : -em (lekarz → lekarzem, okno → oknem). Féminin : -ą (mama → mamą, kawa → kawą). Pluriel : -ami (z kolegami)."
+    },
+    {
+     "title": "Les emplois",
+     "body": "Après być pour dire ce qu'on est : jestem studentem. Avec z = « avec » : z bratem. Le moyen ou l'outil : jadę autobusem, piszę długopisem."
+    },
+    {
+     "title": "Les adjectifs",
+     "body": "Masculin et neutre : -ym / -im (dobrym), féminin : -ą (dobrą)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Jestem nauczycielem.",
+     "roman": "YÈ-stèmm na-ou-tchy-TCHÈ-lèmm",
+     "fr": "Je suis professeur."
+    },
+    {
+     "ko": "Idę do kina z siostrą.",
+     "roman": "I-dè do KI-na s CHO-stron",
+     "fr": "Je vais au cinéma avec ma sœur."
+    },
+    {
+     "ko": "Kawa z mlekiem.",
+     "roman": "KA-va z MLÈ-kièmm",
+     "fr": "Café au lait."
+    },
+    {
+     "ko": "Jadę tramwajem.",
+     "roman": "YA-dè tramm-VA-yèmm",
+     "fr": "Je prends le tramway."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Ona jest ___ (lekarka).",
+     "answer": "lekarką",
+     "wrong": [
+      "lekarka",
+      "lekarkę"
+     ],
+     "why": "Après być, instrumental : -ą."
+    },
+    {
+     "question": "Herbata z ___ (cytryna).",
+     "answer": "cytryną",
+     "wrong": [
+      "cytryna",
+      "cytrynę"
+     ],
+     "why": "Z = avec : instrumental."
+    },
+    {
+     "question": "Jadę ___ (pociąg).",
+     "answer": "pociągiem",
+     "wrong": [
+      "pociąg",
+      "pociągu"
+     ],
+     "why": "Le moyen de transport : instrumental."
+    }
+   ]
+  },
+  {
+   "id": "locative",
+   "title": "Le locatif : où l'on est",
+   "category": "Les cas",
+   "level": 2,
+   "summary": "W Polsce, na poczcie, o tobie.",
+   "sections": [
+    {
+     "title": "Avec w, na, o, po, przy",
+     "body": "Le locatif ne s'emploie qu'après une préposition. Où l'on est : w (dans), na (sur, ou pour certains lieux)."
+    },
+    {
+     "title": "Les terminaisons",
+     "body": "Souvent -e, avec la consonne qui change : Polska → w Polsce, miasto → w mieście, Kraków → w Krakowie.\nAprès k, g, ch et les consonnes douces : -u (w domu, w parku, na dworcu). Les féminins en -ia, -ja : -i (w kuchni, w Hiszpanii)."
+    },
+    {
+     "title": "W ou na ?",
+     "body": "Na pour : na poczcie, na uniwersytecie, na dworcu, na plaży, na koncercie, na wakacjach. W pour la plupart des autres : w sklepie, w kinie."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Mieszkam w Polsce.",
+     "roman": "MIÈ-chkamm f POL-stsè",
+     "fr": "J'habite en Pologne."
+    },
+    {
+     "ko": "Jestem w domu.",
+     "roman": "YÈ-stèmm v DO-mou",
+     "fr": "Je suis à la maison."
+    },
+    {
+     "ko": "Pracuje na poczcie.",
+     "roman": "pra-TSOU-yè na POTCH-tchè",
+     "fr": "Il travaille à la poste."
+    },
+    {
+     "ko": "Rozmawiamy o filmie.",
+     "roman": "roz-ma-VIA-my o FIL-miè",
+     "fr": "Nous parlons du film."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Mieszkam w ___ (Kraków).",
+     "answer": "Krakowie",
+     "wrong": [
+      "Kraków",
+      "Krakowa"
+     ],
+     "why": "Locatif : Krakowie."
+    },
+    {
+     "question": "Studiuję ___ uniwersytecie.",
+     "answer": "na",
+     "wrong": [
+      "w",
+      "do"
+     ],
+     "why": "On dit na uniwersytecie."
+    },
+    {
+     "question": "Jestem w ___ (kuchnia).",
+     "answer": "kuchni",
+     "wrong": [
+      "kuchnię",
+      "kuchnia"
+     ],
+     "why": "-ia devient -i au locatif."
+    }
+   ]
+  },
+  {
+   "id": "genitive",
+   "title": "Le génitif : de, sans, vers",
+   "category": "Les cas",
+   "level": 2,
+   "summary": "Do sklepu, bez cukru, filiżanka kawy.",
+   "sections": [
+    {
+     "title": "Les emplois",
+     "body": "Après de nombreuses prépositions : do (vers), z (de, provenance), bez (sans), od (depuis), dla (pour), obok (à côté).\nPour la possession : dom brata (la maison du frère). Après la négation (nie mam kawy) et les quantités (dużo pracy, filiżanka kawy)."
+    },
+    {
+     "title": "Les terminaisons",
+     "body": "Féminin : -y ou -i (kawa → kawy, Polska → Polski). Neutre : -a (piwo → piwa). Masculin : -a pour les personnes, les animaux et beaucoup d'objets (brat → brata, chleb → chleba), -u pour beaucoup d'autres (dom → domu, sklep → sklepu)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Idę do sklepu.",
+     "roman": "I-dè do SKLÈ-pou",
+     "fr": "Je vais au magasin."
+    },
+    {
+     "ko": "Jestem z Francji.",
+     "roman": "YÈ-stèmm s FRANN-tsyi",
+     "fr": "Je viens de France."
+    },
+    {
+     "ko": "Herbata bez cukru.",
+     "roman": "khèr-BA-ta bès TSOU-krou",
+     "fr": "Un thé sans sucre."
+    },
+    {
+     "ko": "To jest samochód mojego taty.",
+     "roman": "to yèst sa-MO-khout mo-YÈ-go TA-ty",
+     "fr": "C'est la voiture de mon père."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Idę do ___ (kino).",
+     "answer": "kina",
+     "wrong": [
+      "kino",
+      "kinie"
+     ],
+     "why": "Do + génitif : neutre en -a."
+    },
+    {
+     "question": "Kawa bez ___ (mleko).",
+     "answer": "mleka",
+     "wrong": [
+      "mleko",
+      "mlekiem"
+     ],
+     "why": "Bez + génitif."
+    },
+    {
+     "question": "Dużo ___ (praca).",
+     "answer": "pracy",
+     "wrong": [
+      "praca",
+      "pracę"
+     ],
+     "why": "Après dużo : génitif."
+    }
+   ]
+  },
+  {
+   "id": "dative",
+   "title": "Le datif : à qui",
+   "category": "Les cas",
+   "level": 3,
+   "summary": "Daję mamie, pomagam bratu, podoba mi się.",
+   "sections": [
+    {
+     "title": "Les emplois",
+     "body": "Le destinataire : daję prezent mamie (à maman). Avec certains verbes : pomagać (aider), dziękować (remercier), podobać się (plaire)."
+    },
+    {
+     "title": "Les pronoms",
+     "body": "mi (à moi), ci (à toi), mu (à lui), jej (à elle), nam, wam, im."
+    },
+    {
+     "title": "Les terminaisons",
+     "body": "Masculin : -owi (brat → bratu est une exception ; kolega → koledze ; Piotr → Piotrowi). Féminin : comme le locatif (mama → mamie). Neutre : -u (dziecko → dziecku)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Dziękuję panu.",
+     "roman": "djèn-KOU-yè PA-nou",
+     "fr": "Je vous remercie (monsieur)."
+    },
+    {
+     "ko": "Pomagam koledze.",
+     "roman": "po-MA-gamm ko-LÈ-dzè",
+     "fr": "J'aide un copain."
+    },
+    {
+     "ko": "Podoba mi się ten film.",
+     "roman": "po-DO-ba mi chè tènn film",
+     "fr": "Ce film me plaît."
+    },
+    {
+     "ko": "Daję kwiaty mamie.",
+     "roman": "DA-yè KFIA-ty MA-miè",
+     "fr": "Je donne des fleurs à maman."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« Ça me plaît » :",
+     "answer": "Podoba mi się.",
+     "wrong": [
+      "Podobam się.",
+      "Podoba mnie."
+     ],
+     "why": "Mi = à moi (datif)."
+    },
+    {
+     "question": "Pomagam ___ (Piotr).",
+     "answer": "Piotrowi",
+     "wrong": [
+      "Piotra",
+      "Piotrem"
+     ],
+     "why": "Pomagać + datif : -owi."
+    },
+    {
+     "question": "Dziękuję ___ (ty).",
+     "answer": "ci",
+     "wrong": [
+      "ty",
+      "cię"
+     ],
+     "why": "Dziękować + datif : ci."
+    }
+   ]
+  },
+  {
+   "id": "plural",
+   "title": "Le pluriel",
+   "category": "Bases de la phrase",
+   "level": 2,
+   "summary": "-y, -i, -e, -a, et le pluriel des hommes.",
+   "sections": [
+    {
+     "title": "Les terminaisons",
+     "body": "Féminin et masculin : -y ou -i (kawa → kawy, kot → koty, książka → książki), -e après une consonne douce (ulica → ulice, klucz → klucze).\nNeutre : -a (okno → okna, piwo → piwa)."
+    },
+    {
+     "title": "Le pluriel des hommes",
+     "body": "Pour un groupe de personnes de sexe masculin, la forme change : student → studenci, Polak → Polacy. Pronom : oni (sinon one)."
+    },
+    {
+     "title": "Irréguliers",
+     "body": "człowiek → ludzie, dziecko → dzieci, rok → lata, oko → oczy, ręka → ręce."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "dwa koty",
+     "roman": "dva KO-ty",
+     "fr": "deux chats"
+    },
+    {
+     "ko": "Te książki są ciekawe.",
+     "roman": "tè KCHON-chki son tchè-KA-vè",
+     "fr": "Ces livres sont intéressants."
+    },
+    {
+     "ko": "Polacy lubią piłkę nożną.",
+     "roman": "po-LA-tsy LOU-bion PIW-kè NOJ-non",
+     "fr": "Les Polonais aiment le football."
+    },
+    {
+     "ko": "Dzieci są w szkole.",
+     "roman": "DJÈ-tchi son f CHKO-lè",
+     "fr": "Les enfants sont à l'école."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Le pluriel de « okno » :",
+     "answer": "okna",
+     "wrong": [
+      "okny",
+      "okne"
+     ],
+     "why": "Les neutres prennent -a."
+    },
+    {
+     "question": "Le pluriel de « człowiek » :",
+     "answer": "ludzie",
+     "wrong": [
+      "człowieki",
+      "człowieci"
+     ],
+     "why": "Pluriel irrégulier."
+    },
+    {
+     "question": "Le pluriel de « ulica » :",
+     "answer": "ulice",
+     "wrong": [
+      "ulicy",
+      "ulici"
+     ],
+     "why": "Après une consonne douce : -e."
+    }
+   ]
+  },
+  {
+   "id": "numbers_cases",
+   "title": "Compter : nombres et cas",
+   "category": "Bases de la phrase",
+   "level": 3,
+   "summary": "Dwa koty, pięć kotów : à partir de 5, le génitif pluriel.",
+   "sections": [
+    {
+     "title": "1, 2-4, 5 et plus",
+     "body": "1 : le nom au singulier (jeden kot, jedna kawa). 2, 3, 4 : nominatif pluriel (dwa koty, trzy kawy). 5 et plus : génitif pluriel (pięć kotów, sześć kaw)."
+    },
+    {
+     "title": "Les nombres en 22, 23, 24…",
+     "body": "Ils suivent la règle de 2-4 : dwadzieścia dwa koty. Mais 12, 13, 14 suivent celle de 5 : dwanaście kotów."
+    },
+    {
+     "title": "Dwa ou dwie ?",
+     "body": "Dwie devant les noms féminins : dwie kawy, dwie siostry."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "jeden bilet",
+     "roman": "YÈ-dènn BI-lèt",
+     "fr": "un billet"
+    },
+    {
+     "ko": "dwa bilety",
+     "roman": "dva bi-LÈ-ty",
+     "fr": "deux billets"
+    },
+    {
+     "ko": "pięć biletów",
+     "roman": "pièntch bi-LÈ-touf",
+     "fr": "cinq billets"
+    },
+    {
+     "ko": "dwie kawy i trzy herbaty",
+     "roman": "dviè KA-vy i tchy khèr-BA-ty",
+     "fr": "deux cafés et trois thés"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "5 + kawa :",
+     "answer": "pięć kaw",
+     "wrong": [
+      "pięć kawy",
+      "pięć kawa"
+     ],
+     "why": "À partir de 5 : génitif pluriel."
+    },
+    {
+     "question": "2 + siostra :",
+     "answer": "dwie siostry",
+     "wrong": [
+      "dwa siostry",
+      "dwie sióstr"
+     ],
+     "why": "Féminin : dwie + nominatif pluriel."
+    },
+    {
+     "question": "12 + kot :",
+     "answer": "dwanaście kotów",
+     "wrong": [
+      "dwanaście koty",
+      "dwanaście kot"
+     ],
+     "why": "12 à 14 suivent la règle de 5."
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "title": "Le passé",
+   "category": "Le temps",
+   "level": 2,
+   "summary": "Byłem, byłam : le passé s'accorde avec le genre.",
+   "sections": [
+    {
+     "title": "La formation",
+     "body": "On part de l'infinitif sans -ć et on ajoute -ł- puis la terminaison : czytać → czytał.\nHomme : czytałem, czytałeś, czytał. Femme : czytałam, czytałaś, czytała. Pluriel : czytaliśmy, czytaliście, czytali (avec un homme) / czytałyśmy, czytałyście, czytały."
+    },
+    {
+     "title": "Les verbes en -eć",
+     "body": "Le e devient a au singulier : mieć → miałem, miała ; mais pluriel mieli."
+    },
+    {
+     "title": "Quelques irréguliers",
+     "body": "iść → szedłem, szłam ; jeść → jadłem ; móc → mogłem, mógł."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Byłem wczoraj w Krakowie.",
+     "roman": "BY-wèmm FTCHO-ray f kra-KO-viè",
+     "fr": "J'étais à Cracovie hier. (homme)"
+    },
+    {
+     "ko": "Byłam bardzo zmęczona.",
+     "roman": "BY-wamm BAR-dzo zmèn-TCHO-na",
+     "fr": "J'étais très fatiguée. (femme)"
+    },
+    {
+     "ko": "Co robiłeś w weekend?",
+     "roman": "tso ro-BI-wèch v vè-È-kènnt ?",
+     "fr": "Qu'as-tu fait le week-end ?"
+    },
+    {
+     "ko": "Mieliśmy dużo szczęścia.",
+     "roman": "MIÈ-lich-my DOU-jo CHTCHIN-chtcha",
+     "fr": "Nous avons eu beaucoup de chance."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Une femme dit « j'ai lu » :",
+     "answer": "czytałam",
+     "wrong": [
+      "czytałem",
+      "czytała"
+     ],
+     "why": "Femme, ja : -łam."
+    },
+    {
+     "question": "Un homme dit « j'avais » :",
+     "answer": "miałem",
+     "wrong": [
+      "mieliśmy",
+      "miałam"
+     ],
+     "why": "Mieć : e → a au singulier."
+    },
+    {
+     "question": "Ils (des hommes) étaient :",
+     "answer": "byli",
+     "wrong": [
+      "były",
+      "był"
+     ],
+     "why": "Groupe avec des hommes : -li."
+    }
+   ]
+  },
+  {
+   "id": "aspect",
+   "title": "L'aspect : imperfectif et perfectif",
+   "category": "Le temps",
+   "level": 2,
+   "summary": "Robić / zrobić : en cours ou terminé.",
+   "sections": [
+    {
+     "title": "Deux verbes pour une action",
+     "body": "Presque chaque verbe existe en deux versions. L'imperfectif voit l'action en cours ou répétée (robić, pisać, czytać). Le perfectif voit l'action finie, avec un résultat (zrobić, napisać, przeczytać)."
+    },
+    {
+     "title": "Au passé",
+     "body": "Pisałem list = j'écrivais une lettre (en cours, ou souvent). Napisałem list = j'ai écrit la lettre (c'est fait)."
+    },
+    {
+     "title": "Au présent ?",
+     "body": "Le perfectif n'a pas de présent : sa forme « présente » veut dire le futur. Zrobię to jutro = je le ferai demain."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Czytałem książkę cały wieczór.",
+     "roman": "tchy-TA-wèmm KCHON-chkè TSA-wy VIÈ-tchour",
+     "fr": "J'ai lu un livre toute la soirée. (durée)"
+    },
+    {
+     "ko": "Przeczytałem tę książkę.",
+     "roman": "pchè-tchy-TA-wèmm tè KCHON-chkè",
+     "fr": "J'ai lu ce livre (jusqu'au bout)."
+    },
+    {
+     "ko": "Codziennie piję kawę.",
+     "roman": "tso-DJÈNN-gnè PI-yè KA-vè",
+     "fr": "Je bois du café tous les jours."
+    },
+    {
+     "ko": "Wypiję kawę i pójdę.",
+     "roman": "vy-PI-yè KA-vè i POUY-dè",
+     "fr": "Je boirai mon café et j'irai."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« J'ai fini d'écrire la lettre » :",
+     "answer": "Napisałem list.",
+     "wrong": [
+      "Pisałem list.",
+      "Piszę list."
+     ],
+     "why": "Résultat atteint : perfectif."
+    },
+    {
+     "question": "« Zrobię » veut dire…",
+     "answer": "je ferai",
+     "wrong": [
+      "je fais",
+      "je faisais"
+     ],
+     "why": "Un perfectif au présent a un sens futur."
+    },
+    {
+     "question": "Pour une habitude, on emploie…",
+     "answer": "l'imperfectif",
+     "wrong": [
+      "le perfectif",
+      "le conditionnel"
+     ],
+     "why": "Action répétée : imperfectif."
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Le futur",
+   "category": "Le temps",
+   "level": 2,
+   "summary": "Będę czytać (imperfectif), przeczytam (perfectif).",
+   "sections": [
+    {
+     "title": "Futur imperfectif",
+     "body": "będę, będziesz, będzie, będziemy, będziecie, będą + infinitif : będę pracować (je travaillerai, je serai en train de travailler)."
+    },
+    {
+     "title": "Futur perfectif",
+     "body": "On conjugue simplement le perfectif comme au présent : zrobię, kupię, przeczytam."
+    },
+    {
+     "title": "Być au futur",
+     "body": "Będę w domu = je serai à la maison."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Jutro będę pracować.",
+     "roman": "YOU-tro BÈN-dè pra-TSO-vatch",
+     "fr": "Demain je travaillerai."
+    },
+    {
+     "ko": "Kupię ci prezent.",
+     "roman": "KOU-piè tchi PRÈ-zènnt",
+     "fr": "Je t'achèterai un cadeau."
+    },
+    {
+     "ko": "Będziemy w Gdańsku w lipcu.",
+     "roman": "bèn-DJÈ-my v GDAGN-skou v LIP-tsou",
+     "fr": "Nous serons à Gdańsk en juillet."
+    },
+    {
+     "ko": "Zadzwonię wieczorem.",
+     "roman": "za-DZVO-gnè viè-TCHO-rèmm",
+     "fr": "J'appellerai ce soir."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« Nous serons » :",
+     "answer": "będziemy",
+     "wrong": [
+      "jesteśmy",
+      "byliśmy"
+     ],
+     "why": "Futur de być : będziemy."
+    },
+    {
+     "question": "Ty ___ czytać.",
+     "answer": "będziesz",
+     "wrong": [
+      "będzie",
+      "będę"
+     ],
+     "why": "Ty : będziesz."
+    },
+    {
+     "question": "« Je l'achèterai » (perfectif kupić) :",
+     "answer": "kupię",
+     "wrong": [
+      "kupuję",
+      "kupiłem"
+     ],
+     "why": "Perfectif au présent = futur."
+    }
+   ]
+  },
+  {
+   "id": "motion",
+   "title": "Aller : iść ou jechać ?",
+   "category": "Verbes essentiels",
+   "level": 2,
+   "summary": "À pied ou en véhicule, une fois ou d'habitude.",
+   "sections": [
+    {
+     "title": "À pied ou en véhicule",
+     "body": "Iść (idę, idziesz) = aller à pied. Jechać (jadę, jedziesz) = aller en véhicule, même en vélo. Lecieć = en avion."
+    },
+    {
+     "title": "Une fois ou d'habitude",
+     "body": "Pour une habitude ou un mouvement sans but, on prend chodzić (chodzę) et jeździć (jeżdżę) : chodzę do szkoły codziennie."
+    },
+    {
+     "title": "Où ?",
+     "body": "Do + génitif (do sklepu), na + accusatif (na pocztę, na koncert), w + accusatif pour les montagnes (w góry)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Idę do pracy.",
+     "roman": "I-dè do PRA-tsy",
+     "fr": "Je vais au travail (à pied)."
+    },
+    {
+     "ko": "Jadę do Warszawy pociągiem.",
+     "roman": "YA-dè do var-CHA-vy po-TCHON-guièmm",
+     "fr": "Je vais à Varsovie en train."
+    },
+    {
+     "ko": "Codziennie chodzę na basen.",
+     "roman": "tso-DJÈNN-gnè KHO-dzè na BA-ssènn",
+     "fr": "Je vais à la piscine tous les jours."
+    },
+    {
+     "ko": "Lecimy do Paryża.",
+     "roman": "lè-TCHI-my do pa-RY-ja",
+     "fr": "Nous partons en avion pour Paris."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« Je vais à Cracovie (en train) » :",
+     "answer": "Jadę do Krakowa.",
+     "wrong": [
+      "Idę do Krakowa.",
+      "Chodzę do Krakowa."
+     ],
+     "why": "En véhicule : jechać."
+    },
+    {
+     "question": "« Je vais à l'école tous les jours (à pied) » :",
+     "answer": "Chodzę do szkoły codziennie.",
+     "wrong": [
+      "Idę do szkoły codziennie.",
+      "Jadę do szkoły codziennie."
+     ],
+     "why": "Habitude à pied : chodzić."
+    },
+    {
+     "question": "Na koncert, na pocztę : na + …",
+     "answer": "accusatif",
+     "wrong": [
+      "locatif",
+      "génitif"
+     ],
+     "why": "Le mouvement vers : accusatif."
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "title": "Les verbes avec się",
+   "category": "Verbes essentiels",
+   "level": 2,
+   "summary": "Myję się, uczę się : się ne change jamais.",
+   "sections": [
+    {
+     "title": "Un seul pronom",
+     "body": "Se, me, te, nous… se disent tous się : myję się (je me lave), myjesz się (tu te laves)."
+    },
+    {
+     "title": "La place de się",
+     "body": "Się évite la toute première place et aime se placer tôt dans la phrase : Jak się masz? / Uczę się polskiego."
+    },
+    {
+     "title": "Des verbes toujours avec się",
+     "body": "uczyć się (apprendre), bać się (avoir peur), śmiać się (rire), podobać się (plaire), nazywać się (s'appeler)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Nazywam się Kowalski.",
+     "roman": "na-ZY-vamm chè ko-VAL-ski",
+     "fr": "Je m'appelle Kowalski."
+    },
+    {
+     "ko": "Uczymy się razem.",
+     "roman": "ou-TCHY-my chè RA-zèmm",
+     "fr": "Nous étudions ensemble."
+    },
+    {
+     "ko": "Boję się burzy.",
+     "roman": "BO-yè chè BOU-jy",
+     "fr": "J'ai peur de l'orage."
+    },
+    {
+     "ko": "Spotykamy się o ósmej.",
+     "roman": "spo-ty-KA-my chè o OUS-mèy",
+     "fr": "On se retrouve à huit heures."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« Tu te lèves » :",
+     "answer": "wstajesz",
+     "wrong": [
+      "wstajesz się",
+      "się wstajesz"
+     ],
+     "why": "Wstawać n'a pas de się en polonais."
+    },
+    {
+     "question": "« Nous nous lavons » :",
+     "answer": "myjemy się",
+     "wrong": [
+      "myjemy nas",
+      "nas myjemy"
+     ],
+     "why": "Się pour toutes les personnes."
+    },
+    {
+     "question": "« J'apprends le polonais » :",
+     "answer": "Uczę się polskiego.",
+     "wrong": [
+      "Uczę polskiego.",
+      "Się uczę polski."
+     ],
+     "why": "Uczyć się + génitif."
+    }
+   ]
+  },
+  {
+   "id": "possessives",
+   "title": "Les possessifs et swój",
+   "category": "Pronoms",
+   "level": 2,
+   "summary": "mój, twój, jego, jej, nasz, wasz, ich, et swój.",
+   "sections": [
+    {
+     "title": "Les formes",
+     "body": "mój / moja / moje (mon), twój / twoja / twoje (ton), nasz / nasza / nasze (notre), wasz (votre) s'accordent avec l'objet.\njego (son, à lui), jej (son, à elle), ich (leur) ne changent jamais."
+    },
+    {
+     "title": "Swój",
+     "body": "Quand le possesseur est le sujet de la phrase, on emploie swój : Piotr kocha swoją żonę (sa propre femme). Avec jego, ce serait la femme d'un autre."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "To jest mój pokój.",
+     "roman": "to yèst mouy PO-kouy",
+     "fr": "C'est ma chambre."
+    },
+    {
+     "ko": "Gdzie jest twoja torba?",
+     "roman": "gdjè yèst TFO-ya TOR-ba ?",
+     "fr": "Où est ton sac ?"
+    },
+    {
+     "ko": "Jej brat mieszka w Łodzi.",
+     "roman": "yèy brat MIÈ-chka v WO-dji",
+     "fr": "Son frère (à elle) habite à Łódź."
+    },
+    {
+     "ko": "Anna szuka swojego telefonu.",
+     "roman": "ANN-na CHOU-ka sfo-YÈ-go tè-lè-FO-nou",
+     "fr": "Anna cherche son téléphone."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "« Ma sœur » :",
+     "answer": "moja siostra",
+     "wrong": [
+      "mój siostra",
+      "moje siostra"
+     ],
+     "why": "Siostra est féminin : moja."
+    },
+    {
+     "question": "Ewa dzwoni do ___ mamy (sa propre mère).",
+     "answer": "swojej",
+     "wrong": [
+      "jej",
+      "mojej"
+     ],
+     "why": "Le possesseur est le sujet : swój."
+    },
+    {
+     "question": "« Leur maison » :",
+     "answer": "ich dom",
+     "wrong": [
+      "ichy dom",
+      "swój dom"
+     ],
+     "why": "Ich ne change pas."
+    }
+   ]
+  },
+  {
+   "id": "comparisons",
+   "title": "Comparer",
+   "category": "Bases de la phrase",
+   "level": 2,
+   "summary": "-szy (plus), najbardziej, niż (que).",
+   "sections": [
+    {
+     "title": "Le comparatif",
+     "body": "On ajoute -szy ou -ejszy : tani → tańszy, ładny → ładniejszy. Pour les longs adjectifs : bardziej (plus) + adjectif : bardziej interesujący."
+    },
+    {
+     "title": "Le superlatif",
+     "body": "On ajoute naj- devant le comparatif : najtańszy, najładniejszy."
+    },
+    {
+     "title": "Les irréguliers",
+     "body": "dobry → lepszy → najlepszy ; zły → gorszy → najgorszy ; duży → większy ; mały → mniejszy."
+    },
+    {
+     "title": "« Que »",
+     "body": "Niż + nominatif, ou od + génitif : Kraków jest mniejszy niż Warszawa."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Ten hotel jest tańszy.",
+     "roman": "tènn KHO-tèl yèst TAGN-chy",
+     "fr": "Cet hôtel est moins cher."
+    },
+    {
+     "ko": "Moja siostra jest starsza ode mnie.",
+     "roman": "MO-ya CHO-stra yèst STAR-cha O-dè mgnè",
+     "fr": "Ma sœur est plus âgée que moi."
+    },
+    {
+     "ko": "To najlepsza pizza w mieście.",
+     "roman": "to nay-LÈP-cha PIZ-za v MIÈ-chtchè",
+     "fr": "C'est la meilleure pizza de la ville."
+    },
+    {
+     "ko": "Kraków jest mniejszy niż Warszawa.",
+     "roman": "KRA-kouf yèst MGNÈY-chy nich var-CHA-va",
+     "fr": "Cracovie est plus petite que Varsovie."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Le comparatif de « dobry » :",
+     "answer": "lepszy",
+     "wrong": [
+      "dobrszy",
+      "bardziej dobry"
+     ],
+     "why": "Irrégulier : lepszy."
+    },
+    {
+     "question": "« Le plus grand » :",
+     "answer": "największy",
+     "wrong": [
+      "najduży",
+      "najbardziej duży"
+     ],
+     "why": "duży → większy → największy."
+    },
+    {
+     "question": "Ten hotel jest droższy ___ tamten.",
+     "answer": "niż",
+     "wrong": [
+      "jak",
+      "od"
+     ],
+     "why": "Que = niż + nominatif (od demanderait le génitif : od tamtego)."
+    }
+   ]
+  },
+  {
+   "id": "imperative",
+   "title": "L'impératif",
+   "category": "Verbes essentiels",
+   "level": 3,
+   "summary": "Czytaj!, mów!, chodźmy! : donner un ordre ou conseiller.",
+   "sections": [
+    {
+     "title": "La formation",
+     "body": "On part de la forme oni sans terminaison : czytają → czytaj, piszą → pisz, mówią → mów.\nOn ajoute -my pour « nous » (czytajmy) et -cie pour « vous » (czytajcie)."
+    },
+    {
+     "title": "La politesse",
+     "body": "Avec pan / pani : proszę + infinitif. Proszę usiąść (asseyez-vous), proszę poczekać (attendez)."
+    },
+    {
+     "title": "Interdire",
+     "body": "Nie + impératif imperfectif : nie pij, nie martw się."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Chodź tutaj!",
+     "roman": "khotch TOU-tay !",
+     "fr": "Viens ici !"
+    },
+    {
+     "ko": "Powiedz mi prawdę.",
+     "roman": "PO-vièts mi PRAV-dè",
+     "fr": "Dis-moi la vérité."
+    },
+    {
+     "ko": "Proszę wejść.",
+     "roman": "PRO-chè vèychtch",
+     "fr": "Entrez, je vous prie."
+    },
+    {
+     "ko": "Nie martw się!",
+     "roman": "gnè martf chè !",
+     "fr": "Ne t'inquiète pas !"
+    }
+   ],
+   "quiz": [
+    {
+     "question": "L'impératif de « czytać » (ty) :",
+     "answer": "czytaj",
+     "wrong": [
+      "czytasz",
+      "czyta"
+     ],
+     "why": "Czytają sans -ą : czytaj."
+    },
+    {
+     "question": "« Allons-y ! » :",
+     "answer": "Chodźmy!",
+     "wrong": [
+      "Chodźcie!",
+      "Chodzimy!"
+     ],
+     "why": "-my = nous."
+    },
+    {
+     "question": "Poliment, à un inconnu : « Attendez » :",
+     "answer": "Proszę poczekać.",
+     "wrong": [
+      "Poczekaj!",
+      "Poczekajcie!"
+     ],
+     "why": "Proszę + infinitif."
+    }
+   ]
+  },
+  {
+   "id": "conditional",
+   "title": "Le conditionnel",
+   "category": "Le temps",
+   "level": 3,
+   "summary": "Chciałbym, gdybym… : être poli et imaginer.",
+   "sections": [
+    {
+     "title": "La formation",
+     "body": "Le passé (3e personne) + -bym, -byś, -by, -byśmy, -byście, -by : chciał + bym = chciałbym (je voudrais). Femme : chciałabym."
+    },
+    {
+     "title": "La politesse",
+     "body": "Chciałbym kawę = je voudrais un café. Czy mógłbyś mi pomóc? = pourrais-tu m'aider ?"
+    },
+    {
+     "title": "L'hypothèse",
+     "body": "Gdyby + passé + by : Gdybym miał czas, pojechałbym nad morze (si j'avais le temps, j'irais à la mer)."
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Chciałabym zamówić pizzę.",
+     "roman": "KHTCHA-wa-bymm za-MOU-vitch PIZ-zè",
+     "fr": "Je voudrais commander une pizza. (femme)"
+    },
+    {
+     "ko": "Mógłby pan powtórzyć?",
+     "roman": "MOUGW-by pann pof-TOU-jytch ?",
+     "fr": "Pourriez-vous répéter ?"
+    },
+    {
+     "ko": "Na twoim miejscu poszedłbym do lekarza.",
+     "roman": "na TFO-ïmm MIÈY-stsou po-CHÈDW-bymm do lè-KA-ja",
+     "fr": "À ta place, j'irais chez le médecin."
+    },
+    {
+     "ko": "Gdybym był bogaty, kupiłbym dom.",
+     "roman": "GDY-bymm byw bo-GA-ty kou-PIW-bymm domm",
+     "fr": "Si j'étais riche, j'achèterais une maison."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "Une femme : « je voudrais » :",
+     "answer": "chciałabym",
+     "wrong": [
+      "chciałbym",
+      "chcę"
+     ],
+     "why": "Femme : chciała + bym."
+    },
+    {
+     "question": "Si j'avais le temps : ___ miał czas…",
+     "answer": "Gdybym",
+     "wrong": [
+      "Jeśli",
+      "Kiedy bym"
+     ],
+     "why": "Hypothèse : gdyby + bym."
+    },
+    {
+     "question": "« Pourrais-tu ? » (à un homme) :",
+     "answer": "Mógłbyś?",
+     "wrong": [
+      "Możesz by?",
+      "Mogłeś?"
+     ],
+     "why": "Mógł + byś."
+    }
+   ]
+  },
+  {
+   "id": "vocative",
+   "title": "Le vocatif : appeler quelqu'un",
+   "category": "Les cas",
+   "level": 3,
+   "summary": "Anno!, Piotrze!, panie doktorze! : la forme pour interpeller.",
+   "sections": [
+    {
+     "title": "À quoi il sert",
+     "body": "Quand on s'adresse directement à quelqu'un, le nom change : Anna → Anno!, Piotr → Piotrze!, mama → mamo!"
+    },
+    {
+     "title": "Les formes",
+     "body": "Féminin en -a : -o (Kasia → Kasiu pour les diminutifs en -ia). Masculin : -e ou -u (Tomasz → Tomaszu, pan → panie)."
+    },
+    {
+     "title": "Dans la vie courante",
+     "body": "À l'oral familier, on garde souvent le prénom au nominatif. Mais dans les courriels et à l'écrit poli, le vocatif est attendu : Szanowna Pani! Drogi Piotrze!"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "Dzień dobry, pani Anno!",
+     "roman": "djègn DO-bry PA-ni ANN-no !",
+     "fr": "Bonjour, madame Anna !"
+    },
+    {
+     "ko": "Mamo, gdzie jesteś?",
+     "roman": "MA-mo gdjè YÈ-stèch ?",
+     "fr": "Maman, où es-tu ?"
+    },
+    {
+     "ko": "Cześć, Kasiu!",
+     "roman": "tchèchtch KA-chou !",
+     "fr": "Salut, Kasia !"
+    },
+    {
+     "ko": "Panie doktorze, boli mnie głowa.",
+     "roman": "PA-gnè dok-TO-jè BO-li mgnè GWO-va",
+     "fr": "Docteur, j'ai mal à la tête."
+    }
+   ],
+   "quiz": [
+    {
+     "question": "On appelle Anna :",
+     "answer": "Anno!",
+     "wrong": [
+      "Anna!",
+      "Annę!"
+     ],
+     "why": "Vocatif féminin : -o."
+    },
+    {
+     "question": "On appelle Piotr :",
+     "answer": "Piotrze!",
+     "wrong": [
+      "Piotra!",
+      "Piotrem!"
+     ],
+     "why": "Vocatif de Piotr : Piotrze."
+    },
+    {
+     "question": "On appelle sa maman :",
+     "answer": "Mamo!",
+     "wrong": [
+      "Mamę!",
+      "Mamą!"
+     ],
+     "why": "Mama → mamo."
+    }
+   ]
+  }
+ ]
+}

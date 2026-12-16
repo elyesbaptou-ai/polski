@@ -1,0 +1,893 @@
+{
+ "dialogues": [
+  {
+   "id": "cafe",
+   "title": "Au café",
+   "situation": "Tu prends un café dans une kawiarnia de la vieille ville de Cracovie.",
+   "level": 1,
+   "icon": "cup.and.saucer.fill",
+   "speakers": {
+    "A": "Barmanka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry! Co podać?",
+     "roman": "djègn DO-bry ! tso PO-datch ?",
+     "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+     "note": "Co podać? = que puis-je vous servir ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Dzień dobry. Poproszę kawę z mlekiem.",
+     "roman": "djègn DO-bry po-PRO-chè KA-vè z MLÈ-kièmm",
+     "fr": "Bonjour. Un café au lait, s'il vous plaît.",
+     "note": "Poproszę + accusatif : kawa devient kawę."
+    },
+    {
+     "speaker": "A",
+     "ko": "Dużą czy małą?",
+     "roman": "DOU-jon tchy MA-won ?",
+     "fr": "Un grand ou un petit ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Małą, proszę. I kawałek sernika.",
+     "roman": "MA-won PRO-chè i ka-VA-wèk sèr-NI-ka",
+     "fr": "Un petit, s'il vous plaît. Et une part de gâteau au fromage.",
+     "note": "Kawałek + génitif : sernik devient sernika."
+    },
+    {
+     "speaker": "A",
+     "ko": "Na miejscu czy na wynos?",
+     "roman": "na MIÈY-stsou tchy na VY-nos ?",
+     "fr": "Sur place ou à emporter ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Na miejscu. Ile płacę?",
+     "roman": "na MIÈY-stsou I-lè PWA-tsè ?",
+     "fr": "Sur place. Combien je vous dois ?",
+     "note": "Ile płacę? = littéralement « combien je paie ? »."
+    },
+    {
+     "speaker": "A",
+     "ko": "Razem dwadzieścia dwa złote.",
+     "roman": "RA-zèmm dva-DJÈ-chtcha dva ZWO-tè",
+     "fr": "Ça fait vingt-deux zlotys en tout.",
+     "note": "Avec 22, złoty prend la forme złote (règle de 2-4)."
+    },
+    {
+     "speaker": "B",
+     "ko": "Czy mogę zapłacić kartą?",
+     "roman": "tchy MO-guè za-PWA-tchitch KAR-ton ?",
+     "fr": "Je peux payer par carte ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Oczywiście. Proszę bardzo.",
+     "roman": "o-tchy-VI-chtchè PRO-chè BAR-dzo",
+     "fr": "Bien sûr. Voilà."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dziękuję. Miłego dnia!",
+     "roman": "djèn-KOU-yè mi-WÈ-go dgna !",
+     "fr": "Merci. Bonne journée !",
+     "note": "Miłego dnia = une bonne journée (génitif de souhait)."
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "title": "Première rencontre",
+   "situation": "Tu rencontres quelqu'un lors d'un échange linguistique à Varsovie.",
+   "level": 1,
+   "icon": "hand.wave.fill",
+   "speakers": {
+    "A": "Kasia",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Cześć! Jestem Kasia. A ty, jak masz na imię?",
+     "roman": "tchèchtch ! YÈ-stèmm KA-cha a ty yak mach na I-miè ?",
+     "fr": "Salut ! Moi, c'est Kasia. Et toi, comment tu t'appelles ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Cześć, Kasia. Mam na imię Léa. Miło mi.",
+     "roman": "tchèchtch KA-cha mamm na I-miè léa MI-wo mi",
+     "fr": "Salut, Kasia. Je m'appelle Léa. Enchantée."
+    },
+    {
+     "speaker": "A",
+     "ko": "Mi też. Skąd jesteś?",
+     "roman": "mi tèch skont YÈ-stèch ?",
+     "fr": "Moi aussi. D'où viens-tu ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Jestem z Francji, z Bordeaux.",
+     "roman": "YÈ-stèmm s FRANN-tsyi z bor-DÈ-awks",
+     "fr": "Je viens de France, de Bordeaux.",
+     "note": "Les villes étrangères invariables (Bordeaux) ne changent pas."
+    },
+    {
+     "speaker": "A",
+     "ko": "Super! A co robisz w Warszawie?",
+     "roman": "SOU-pèr ! a tso RO-bich v var-CHA-viè ?",
+     "fr": "Super ! Et que fais-tu à Varsovie ?",
+     "note": "W + locatif : Warszawa devient Warszawie."
+    },
+    {
+     "speaker": "B",
+     "ko": "Studiuję tu przez rok. Uczę się polskiego.",
+     "roman": "stou-DIOU-yè tou pchès rok OU-tchè chè pol-SKIÈ-go",
+     "fr": "J'étudie ici pendant un an. J'apprends le polonais."
+    },
+    {
+     "speaker": "A",
+     "ko": "Mówisz już bardzo dobrze!",
+     "roman": "MOU-vich youch BAR-dzo DO-bjè !",
+     "fr": "Tu parles déjà très bien !"
+    },
+    {
+     "speaker": "B",
+     "ko": "Dzięki, ale polski jest trudny!",
+     "roman": "DJÈN-ki A-lè POL-ski yèst TROUD-ny !",
+     "fr": "Merci, mais le polonais est difficile !"
+    },
+    {
+     "speaker": "A",
+     "ko": "Spokojnie, dasz radę. Może spotkamy się w czwartek na kawę?",
+     "roman": "spo-KOY-gnè dach RA-dè MO-jè spot-KA-my chè f TCHFAR-tèk na KA-vè ?",
+     "fr": "Tranquille, tu vas y arriver. On se voit jeudi pour un café ?",
+     "note": "Dasz radę = tu vas y arriver."
+    },
+    {
+     "speaker": "B",
+     "ko": "Chętnie! Do czwartku!",
+     "roman": "KHÈNT-gnè ! do TCHFART-kou !",
+     "fr": "Avec plaisir ! À jeudi !",
+     "note": "Do + génitif : czwartek devient czwartku."
+    }
+   ]
+  },
+  {
+   "id": "restaurant",
+   "title": "Au restaurant",
+   "situation": "Tu dînes dans un restaurant traditionnel de Gdańsk.",
+   "level": 1,
+   "icon": "fork.knife",
+   "speakers": {
+    "A": "Kelnerka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dobry wieczór! Stolik dla ilu osób?",
+     "roman": "DO-bry VIÈ-tchour ! STO-lik dla I-lou O-ssoup ?",
+     "fr": "Bonsoir ! Une table pour combien de personnes ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Dla dwóch osób, proszę.",
+     "roman": "dla dvoukh O-ssoup PRO-chè",
+     "fr": "Pour deux personnes, s'il vous plaît."
+    },
+    {
+     "speaker": "A",
+     "ko": "Proszę tędy. Oto karta.",
+     "roman": "PRO-chè TÈN-dy O-to KAR-ta",
+     "fr": "Par ici, je vous prie. Voici le menu."
+    },
+    {
+     "speaker": "B",
+     "ko": "Co pani poleca?",
+     "roman": "tso PA-ni po-LÈ-tsa ?",
+     "fr": "Que nous recommandez-vous ?",
+     "note": "Pani : vous à une femme, verbe à la 3e personne."
+    },
+    {
+     "speaker": "A",
+     "ko": "Polecam pierogi ruskie i żurek. Są bardzo dobre.",
+     "roman": "po-LÈ-tsamm piè-RO-gui ROU-skiè i JOU-rèk son BAR-dzo DO-brè",
+     "fr": "Je vous recommande les pierogi ruskie et le żurek. Ils sont très bons."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dobrze, poproszę żurek i pierogi.",
+     "roman": "DO-bjè po-PRO-chè JOU-rèk i piè-RO-gui",
+     "fr": "D'accord, un żurek et des pierogi, s'il vous plaît."
+    },
+    {
+     "speaker": "A",
+     "ko": "A do picia?",
+     "roman": "a do PI-tcha ?",
+     "fr": "Et comme boisson ?",
+     "note": "Littéralement « et pour boire ? »."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dwa piwa, proszę.",
+     "roman": "dva PI-va PRO-chè",
+     "fr": "Deux bières, s'il vous plaît."
+    },
+    {
+     "speaker": "A",
+     "ko": "Smacznego!",
+     "roman": "smatch-NÈ-go !",
+     "fr": "Bon appétit !"
+    },
+    {
+     "speaker": "B",
+     "ko": "Przepraszam, poproszę rachunek.",
+     "roman": "pchè-PRA-chamm po-PRO-chè ra-KHOU-nèk",
+     "fr": "Excusez-moi, l'addition s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "title": "Demander son chemin",
+   "situation": "Tu cherches le château royal de Varsovie.",
+   "level": 1,
+   "icon": "building.2.fill",
+   "speakers": {
+    "A": "Przechodzień",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "ko": "Przepraszam, jak dojść do Zamku Królewskiego?",
+     "roman": "pchè-PRA-chamm yak doychtch do ZAMM-kou krou-lèf-SKIÈ-go ?",
+     "fr": "Excusez-moi, comment aller au château royal ?",
+     "note": "Dojść do + génitif : Zamek Królewski devient Zamku Królewskiego."
+    },
+    {
+     "speaker": "A",
+     "ko": "To niedaleko. Proszę iść prosto tą ulicą.",
+     "roman": "to gnè-da-LÈ-ko PRO-chè ichtch PRO-sto ton ou-LI-tson",
+     "fr": "Ce n'est pas loin. Allez tout droit dans cette rue.",
+     "note": "Tą ulicą = par cette rue (instrumental)."
+    },
+    {
+     "speaker": "B",
+     "ko": "Prosto, a potem?",
+     "roman": "PRO-sto a PO-tèmm ?",
+     "fr": "Tout droit, et ensuite ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Potem proszę skręcić w lewo przy kościele.",
+     "roman": "PO-tèmm PRO-chè SKRÈN-tchitch v LÈ-vo pchy ko-CHTCHÈ-lè",
+     "fr": "Ensuite, tournez à gauche à l'église.",
+     "note": "Przy + locatif : kościół devient kościele."
+    },
+    {
+     "speaker": "B",
+     "ko": "W lewo przy kościele. Daleko to jest?",
+     "roman": "v LÈ-vo pchy ko-CHTCHÈ-lè da-LÈ-ko to yèst ?",
+     "fr": "À gauche à l'église. C'est loin ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Nie, jakieś pięć minut piechotą.",
+     "roman": "gnè YA-kièch pièntch MI-nout piè-KHO-ton",
+     "fr": "Non, à peu près cinq minutes à pied.",
+     "note": "Piechotą = à pied."
+    },
+    {
+     "speaker": "B",
+     "ko": "Bardzo dziękuję!",
+     "roman": "BAR-dzo djèn-KOU-yè !",
+     "fr": "Merci beaucoup !"
+    },
+    {
+     "speaker": "A",
+     "ko": "Nie ma za co. Miłego zwiedzania!",
+     "roman": "gnè ma za tso mi-WÈ-go zviè-DZA-gna !",
+     "fr": "De rien. Bonne visite !"
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "title": "Dans une boutique",
+   "situation": "Tu essaies une veste dans un magasin de Poznań.",
+   "level": 2,
+   "icon": "bag.fill",
+   "speakers": {
+    "A": "Ekspedientka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry, w czym mogę pomóc?",
+     "roman": "djègn DO-bry f tchymm MO-guè PO-mouts ?",
+     "fr": "Bonjour, en quoi puis-je vous aider ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Szukam kurtki na zimę.",
+     "roman": "CHOU-kamm KOURT-ki na JI-mè",
+     "fr": "Je cherche une veste pour l'hiver.",
+     "note": "Szukać + génitif : kurtka devient kurtki."
+    },
+    {
+     "speaker": "A",
+     "ko": "Jaki rozmiar pani nosi?",
+     "roman": "YA-ki ROZ-miar PA-ni NO-chi ?",
+     "fr": "Quelle taille faites-vous ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Zwykle noszę M.",
+     "roman": "ZVY-klè NO-chè m",
+     "fr": "D'habitude, je fais du M."
+    },
+    {
+     "speaker": "A",
+     "ko": "Ta czarna jest bardzo ciepła. Proszę przymierzyć.",
+     "roman": "ta TCHAR-na yèst BAR-dzo TCHÈ-pwa PRO-chè pchy-MIÈ-jytch",
+     "fr": "Celle-ci, la noire, est très chaude. Essayez-la."
+    },
+    {
+     "speaker": "B",
+     "ko": "Jest trochę za mała. Czy jest większy rozmiar?",
+     "roman": "yèst TRO-khè za MA-wa tchy yèst VIÈNK-chy ROZ-miar ?",
+     "fr": "Elle est un peu trop petite. Il y a une taille au-dessus ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, proszę, tu jest L.",
+     "roman": "tak PRO-chè tou yèst l",
+     "fr": "Oui, tenez, voici le L."
+    },
+    {
+     "speaker": "B",
+     "ko": "Ta jest idealna. Ile kosztuje?",
+     "roman": "ta yèst i-dè-AL-na I-lè ko-CHTOU-yè ?",
+     "fr": "Celle-ci est parfaite. Combien coûte-t-elle ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Trzysta złotych, ale dzisiaj jest dwadzieścia procent zniżki.",
+     "roman": "TCHY-sta ZWO-tykh A-lè DJI-chay yèst dva-DJÈ-chtcha PRO-tsènnt ZNI-chki",
+     "fr": "Trois cents zlotys, mais aujourd'hui il y a vingt pour cent de réduction."
+    },
+    {
+     "speaker": "B",
+     "ko": "Świetnie, wezmę ją.",
+     "roman": "CHFIÈT-gnè VÈZ-mè yon",
+     "fr": "Super, je la prends.",
+     "note": "Ją = la (accusatif de ona)."
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "title": "Chez le médecin",
+   "situation": "Tu ne te sens pas bien depuis deux jours.",
+   "level": 2,
+   "icon": "cross.fill",
+   "speakers": {
+    "A": "Lekarka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry. Co pani dolega?",
+     "roman": "djègn DO-bry tso PA-ni do-LÈ-ga ?",
+     "fr": "Bonjour. Qu'est-ce qui ne va pas ?",
+     "note": "Co pani dolega? = de quoi souffrez-vous ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Od dwóch dni boli mnie gardło i mam gorączkę.",
+     "roman": "ot dvoukh dni BO-li mgnè GAR-dwo i mamm go-RONTCH-kè",
+     "fr": "Depuis deux jours, j'ai mal à la gorge et j'ai de la fièvre."
+    },
+    {
+     "speaker": "A",
+     "ko": "Ile stopni?",
+     "roman": "I-lè STOP-ni ?",
+     "fr": "Combien de degrés ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Wczoraj wieczorem trzydzieści osiem i pół.",
+     "roman": "FTCHO-ray viè-TCHO-rèmm tchy-DJÈ-chtchi O-chèmm i pouw",
+     "fr": "Hier soir, trente-huit et demi."
+    },
+    {
+     "speaker": "A",
+     "ko": "Kaszle pani?",
+     "roman": "KA-chlè PA-ni ?",
+     "fr": "Vous toussez ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Tak, trochę, szczególnie w nocy.",
+     "roman": "tak TRO-khè chtchè-GOUL-gnè v NO-tsy",
+     "fr": "Oui, un peu, surtout la nuit."
+    },
+    {
+     "speaker": "A",
+     "ko": "To pewnie grypa. Przepiszę pani lekarstwo.",
+     "roman": "to PÈV-gnè GRY-pa pchè-PI-chè PA-ni lè-KARST-fo",
+     "fr": "C'est sûrement la grippe. Je vais vous prescrire un médicament."
+    },
+    {
+     "speaker": "B",
+     "ko": "Czy muszę zostać w domu?",
+     "roman": "tchy MOU-chè ZO-statch v DO-mou ?",
+     "fr": "Est-ce que je dois rester à la maison ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, trzy dni. I proszę pić dużo wody.",
+     "roman": "tak tchy dni i PRO-chè pitch DOU-jo VO-dy",
+     "fr": "Oui, trois jours. Et buvez beaucoup d'eau.",
+     "note": "Dużo + génitif : woda devient wody."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dobrze, dziękuję, pani doktor.",
+     "roman": "DO-bjè djèn-KOU-yè PA-ni DOK-tor",
+     "fr": "D'accord, merci, docteur."
+    }
+   ]
+  },
+  {
+   "id": "taxi",
+   "title": "En taxi",
+   "situation": "Tu prends un taxi pour l'aéroport de Cracovie.",
+   "level": 2,
+   "icon": "airplane",
+   "speakers": {
+    "A": "Taksówkarz",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry, dokąd jedziemy?",
+     "roman": "djègn DO-bry DO-kont yè-DJÈ-my ?",
+     "fr": "Bonjour, où allons-nous ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Na lotnisko, proszę.",
+     "roman": "na lot-NI-sko PRO-chè",
+     "fr": "À l'aéroport, s'il vous plaît."
+    },
+    {
+     "speaker": "A",
+     "ko": "O której ma pani samolot?",
+     "roman": "o KTOU-rèy ma PA-ni sa-MO-lot ?",
+     "fr": "Votre avion est à quelle heure ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "O czternastej. Zdążymy?",
+     "roman": "o tchtèr-NA-stèy zdon-JY-my ?",
+     "fr": "À quatorze heures. On aura le temps ?",
+     "note": "Zdążyć = arriver à temps."
+    },
+    {
+     "speaker": "A",
+     "ko": "Spokojnie, teraz nie ma korków.",
+     "roman": "spo-KOY-gnè TÈ-ras gnè ma KOR-kouf",
+     "fr": "Pas d'inquiétude, il n'y a pas de bouchons maintenant.",
+     "note": "Korek = le bouchon (circulation)."
+    },
+    {
+     "speaker": "B",
+     "ko": "Ile kosztuje kurs?",
+     "roman": "I-lè ko-CHTOU-yè kours ?",
+     "fr": "Combien coûte la course ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Około osiemdziesięciu złotych.",
+     "roman": "o-KO-wo o-chèmm-djè-CHÈN-tchou ZWO-tykh",
+     "fr": "Environ quatre-vingts zlotys.",
+     "note": "Około + génitif."
+    },
+    {
+     "speaker": "B",
+     "ko": "Czy mogę zapłacić kartą?",
+     "roman": "tchy MO-guè za-PWA-tchitch KAR-ton ?",
+     "fr": "Je peux payer par carte ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, oczywiście. Jesteśmy na miejscu.",
+     "roman": "tak o-tchy-VI-chtchè yè-STÈCH-my na MIÈY-stsou",
+     "fr": "Oui, bien sûr. Nous sommes arrivés."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dziękuję, do widzenia!",
+     "roman": "djèn-KOU-yè do vi-DZÈ-gna !",
+     "fr": "Merci, au revoir !"
+    }
+   ]
+  },
+  {
+   "id": "hotel",
+   "title": "À l'hôtel",
+   "situation": "Tu arrives à la réception de ton hôtel à Wrocław.",
+   "level": 2,
+   "icon": "house.fill",
+   "speakers": {
+    "A": "Recepcjonistka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "B",
+     "ko": "Dobry wieczór. Mam rezerwację na nazwisko Martin.",
+     "roman": "DO-bry VIÈ-tchour mamm rè-zèr-VA-tsyè na na-ZVI-sko MAR-tinn",
+     "fr": "Bonsoir. J'ai une réservation au nom de Martin."
+    },
+    {
+     "speaker": "A",
+     "ko": "Dobry wieczór. Tak, pokój jednoosobowy na trzy noce.",
+     "roman": "DO-bry VIÈ-tchour tak PO-kouy yèd-no-o-sso-BO-vy na tchy NO-tsè",
+     "fr": "Bonsoir. Oui, une chambre simple pour trois nuits."
+    },
+    {
+     "speaker": "B",
+     "ko": "Zgadza się. Czy śniadanie jest wliczone w cenę?",
+     "roman": "ZGA-dza chè tchy chgna-DA-gnè yèst vli-TCHO-nè f TSÈ-nè ?",
+     "fr": "C'est exact. Le petit-déjeuner est-il compris dans le prix ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, śniadanie jest od siódmej do dziesiątej.",
+     "roman": "tak chgna-DA-gnè yèst ot CHOUD-mèy do djè-CHON-tèy",
+     "fr": "Oui, le petit-déjeuner est servi de sept à dix heures."
+    },
+    {
+     "speaker": "B",
+     "ko": "A czy jest wifi w pokoju?",
+     "roman": "a tchy yèst VI-fi f po-KO-you ?",
+     "fr": "Et il y a le wifi dans la chambre ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, hasło jest na karcie.",
+     "roman": "tak KHA-swo yèst na KAR-tchè",
+     "fr": "Oui, le mot de passe est sur la carte."
+    },
+    {
+     "speaker": "B",
+     "ko": "Świetnie. Do której trzeba się wymeldować?",
+     "roman": "CHFIÈT-gnè do KTOU-rèy TCHÈ-ba chè vy-mèl-DO-vatch ?",
+     "fr": "Parfait. À quelle heure faut-il libérer la chambre ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Do jedenastej. Proszę, tu jest klucz. Pokój numer dwieście cztery.",
+     "roman": "do yè-dè-NA-stèy PRO-chè tou yèst kloutch PO-kouy NOU-mèr DVIÈ-chtchè TCHTÈ-ry",
+     "fr": "Avant onze heures. Voici la clé. Chambre numéro deux cent quatre."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dziękuję bardzo. Dobranoc!",
+     "roman": "djèn-KOU-yè BAR-dzo do-BRA-nots !",
+     "fr": "Merci beaucoup. Bonne nuit !"
+    }
+   ]
+  },
+  {
+   "id": "friend",
+   "title": "Organiser une sortie",
+   "situation": "Ton ami Tomek te propose de sortir ce week-end.",
+   "level": 2,
+   "icon": "bubble",
+   "speakers": {
+    "A": "Tomek",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Hej! Masz plany na sobotę?",
+     "roman": "khèy ! mach PLA-ny na so-BO-tè ?",
+     "fr": "Salut ! Tu as des projets pour samedi ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Jeszcze nie. A co proponujesz?",
+     "roman": "YÈ-chtchè gnè a tso pro-po-NOU-yèch ?",
+     "fr": "Pas encore. Qu'est-ce que tu proposes ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Może pojedziemy nad jezioro? Ma być ładna pogoda.",
+     "roman": "MO-jè po-yè-DJÈ-my nat yè-JO-ro ? ma bytch WAD-na po-GO-da",
+     "fr": "Si on allait au lac ? Il doit faire beau.",
+     "note": "Nad + accusatif : aller au bord de."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dobry pomysł! Jak pojedziemy?",
+     "roman": "DO-bry PO-mysw ! yak po-yè-DJÈ-my ?",
+     "fr": "Bonne idée ! On y va comment ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Moim samochodem. Przyjadę po ciebie o dziewiątej.",
+     "roman": "MO-ïmm sa-mo-KHO-dèmm pchy-YA-dè po TCHÈ-biè o djè-VION-tèy",
+     "fr": "Avec ma voiture. Je passe te prendre à neuf heures.",
+     "note": "Przyjechać po kogoś = venir chercher quelqu'un."
+    },
+    {
+     "speaker": "B",
+     "ko": "Super. Co mam wziąć?",
+     "roman": "SOU-pèr tso mamm vjontch ?",
+     "fr": "Super. Qu'est-ce que je dois prendre ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Kostium kąpielowy i coś do jedzenia.",
+     "roman": "KO-stioumm kom-piè-LO-vy i tsoch do yè-DZÈ-gna",
+     "fr": "Un maillot de bain et quelque chose à manger."
+    },
+    {
+     "speaker": "B",
+     "ko": "Mogę zrobić kanapki.",
+     "roman": "MO-guè ZRO-bitch ka-NAP-ki",
+     "fr": "Je peux faire des sandwichs."
+    },
+    {
+     "speaker": "A",
+     "ko": "Świetnie! To do soboty!",
+     "roman": "CHFIÈT-gnè ! to do so-BO-ty !",
+     "fr": "Génial ! Alors à samedi !"
+    },
+    {
+     "speaker": "B",
+     "ko": "Do soboty, cześć!",
+     "roman": "do so-BO-ty tchèchtch !",
+     "fr": "À samedi, salut !"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "title": "Au travail",
+   "situation": "Ta cheffe te demande où en est un projet.",
+   "level": 3,
+   "icon": "briefcase.fill",
+   "speakers": {
+    "A": "Szefowa",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry. Jak idzie praca nad raportem?",
+     "roman": "djègn DO-bry yak I-djè PRA-tsa nat ra-POR-tèmm ?",
+     "fr": "Bonjour. Comment avance le travail sur le rapport ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Dobrze. Skończyłem już pierwszą część.",
+     "roman": "DO-bjè skogn-TCHY-wèmm youch PIÈRF-chon tchinchtch",
+     "fr": "Bien. J'ai déjà terminé la première partie.",
+     "note": "Skończyć (perfectif) : c'est fait."
+    },
+    {
+     "speaker": "A",
+     "ko": "Świetnie. Kiedy będzie gotowy cały raport?",
+     "roman": "CHFIÈT-gnè KIÈ-dy BÈN-djè go-TO-vy TSA-wy RA-port ?",
+     "fr": "Parfait. Quand le rapport entier sera-t-il prêt ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Myślę, że do piątku, ale potrzebuję jeszcze danych z działu sprzedaży.",
+     "roman": "MY-chlè jè do PIONT-kou A-lè pot-chè-BOU-yè YÈ-chtchè DA-nykh z DJA-wou spchè-DA-jy",
+     "fr": "Je pense d'ici vendredi, mais j'ai encore besoin des données du service commercial."
+    },
+    {
+     "speaker": "A",
+     "ko": "Rozumiem. Napiszę do nich dzisiaj.",
+     "roman": "ro-ZOU-mièmm na-PI-chè do nikh DJI-chay",
+     "fr": "Je comprends. Je leur écrirai aujourd'hui."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dziękuję. Czy możemy też przesunąć spotkanie na czwartek?",
+     "roman": "djèn-KOU-yè tchy mo-JÈ-my tèch pchè-SSOU-nontch spot-KA-gnè na TCHFAR-tèk ?",
+     "fr": "Merci. Pourrait-on aussi déplacer la réunion à jeudi ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Oczywiście. O której panu pasuje?",
+     "roman": "o-tchy-VI-chtchè o KTOU-rèy PA-nou pa-SSOU-yè ?",
+     "fr": "Bien sûr. À quelle heure cela vous convient-il ?",
+     "note": "Pasować = convenir."
+    },
+    {
+     "speaker": "B",
+     "ko": "Najlepiej rano, o dziesiątej.",
+     "roman": "nay-LÈ-pièy RA-no o djè-CHON-tèy",
+     "fr": "De préférence le matin, à dix heures."
+    },
+    {
+     "speaker": "A",
+     "ko": "Dobrze, zapiszę w kalendarzu.",
+     "roman": "DO-bjè za-PI-chè f ka-lènn-DA-jou",
+     "fr": "D'accord, je le note dans l'agenda."
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "title": "Au téléphone",
+   "situation": "Tu appelles le service client parce que ta commande n'est pas arrivée.",
+   "level": 3,
+   "icon": "globe",
+   "speakers": {
+    "A": "Konsultant",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry, nazywam się Marek Nowak. W czym mogę pomóc?",
+     "roman": "djègn DO-bry na-ZY-vamm chè MA-rèk NO-vak f tchymm MO-guè PO-mouts ?",
+     "fr": "Bonjour, je m'appelle Marek Nowak. En quoi puis-je vous aider ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Dzień dobry. Dwa tygodnie temu zamówiłam buty, ale paczka nie przyszła.",
+     "roman": "djègn DO-bry dva ty-GOD-gnè TÈ-mou za-mou-VI-wamm BOU-ty A-lè PATCH-ka gnè PCHY-chwa",
+     "fr": "Bonjour. Il y a deux semaines, j'ai commandé des chaussures, mais le colis n'est pas arrivé.",
+     "note": "Temu = il y a (dans le passé)."
+    },
+    {
+     "speaker": "A",
+     "ko": "Przykro mi. Czy może pani podać numer zamówienia?",
+     "roman": "PCHY-kro mi tchy MO-jè PA-ni PO-datch NOU-mèr za-mou-VIÈ-gna ?",
+     "fr": "Je suis désolé. Pouvez-vous me donner le numéro de commande ?"
+    },
+    {
+     "speaker": "B",
+     "ko": "Tak, to cztery, pięć, osiem, dwa, jeden.",
+     "roman": "tak to TCHTÈ-ry pièntch O-chèmm dva YÈ-dènn",
+     "fr": "Oui, c'est quatre, cinq, huit, deux, un."
+    },
+    {
+     "speaker": "A",
+     "ko": "Dziękuję. Widzę, że paczka utknęła w magazynie.",
+     "roman": "djèn-KOU-yè VI-dzè jè PATCH-ka outk-NÈ-wa v ma-ga-ZY-gnè",
+     "fr": "Merci. Je vois que le colis est bloqué à l'entrepôt."
+    },
+    {
+     "speaker": "B",
+     "ko": "Kiedy mogę się jej spodziewać?",
+     "roman": "KIÈ-dy MO-guè chè yèy spo-DJÈ-vatch ?",
+     "fr": "Quand puis-je l'attendre ?",
+     "note": "Spodziewać się + génitif."
+    },
+    {
+     "speaker": "A",
+     "ko": "Wyślemy ją jutro. Dostanie ją pani w ciągu dwóch dni.",
+     "roman": "vy-CHLÈ-my yon YOU-tro do-STA-gnè yon PA-ni f TCHON-gou dvoukh dni",
+     "fr": "Nous l'enverrons demain. Vous la recevrez d'ici deux jours."
+    },
+    {
+     "speaker": "B",
+     "ko": "A jeśli nie przyjdzie?",
+     "roman": "a YÈ-chli gnè PCHYY-djè ?",
+     "fr": "Et si elle n'arrive pas ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Wtedy zwrócimy pani pieniądze.",
+     "roman": "FTÈ-dy zvrou-TCHI-my PA-ni piè-GNON-dzè",
+     "fr": "Alors nous vous rembourserons."
+    },
+    {
+     "speaker": "B",
+     "ko": "Dobrze, dziękuję za pomoc.",
+     "roman": "DO-bjè djèn-KOU-yè za PO-mots",
+     "fr": "D'accord, merci pour votre aide."
+    }
+   ]
+  },
+  {
+   "id": "flat",
+   "title": "Visiter un appartement",
+   "situation": "Tu visites un appartement à louer à Łódź.",
+   "level": 3,
+   "icon": "house.fill",
+   "speakers": {
+    "A": "Właścicielka",
+    "B": "Toi"
+   },
+   "lines": [
+    {
+     "speaker": "A",
+     "ko": "Dzień dobry, zapraszam. To jest salon.",
+     "roman": "djègn DO-bry za-PRA-chamm to yèst SA-lonn",
+     "fr": "Bonjour, entrez donc. Voici le salon.",
+     "note": "Zapraszam = je vous invite (à entrer)."
+    },
+    {
+     "speaker": "B",
+     "ko": "Jest bardzo jasny. Ile metrów ma mieszkanie?",
+     "roman": "yèst BAR-dzo YAS-ny I-lè MÈ-trouf ma miè-CHKA-gnè ?",
+     "fr": "Il est très lumineux. Combien de mètres carrés fait l'appartement ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Pięćdziesiąt metrów. Są dwa pokoje, kuchnia i łazienka.",
+     "roman": "pièntch-DJÈ-chont MÈ-trouf son dva po-KO-yè KOUKH-gna i wa-JÈNN-ka",
+     "fr": "Cinquante mètres carrés. Il y a deux pièces, une cuisine et une salle de bain."
+    },
+    {
+     "speaker": "B",
+     "ko": "Ile wynosi czynsz?",
+     "roman": "I-lè vy-NO-chi tchynnch ?",
+     "fr": "À combien s'élève le loyer ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Dwa tysiące pięćset złotych miesięcznie, plus media.",
+     "roman": "dva ty-CHON-tsè PIÈNTCH-sèt ZWO-tykh miè-CHÈNTCH-gnè plous MÈ-dia",
+     "fr": "Deux mille cinq cents zlotys par mois, plus les charges.",
+     "note": "Media = les charges (eau, gaz, électricité)."
+    },
+    {
+     "speaker": "B",
+     "ko": "Czy trzeba zapłacić kaucję?",
+     "roman": "tchy TCHÈ-ba za-PWA-tchitch KAW-tsyè ?",
+     "fr": "Faut-il payer une caution ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, w wysokości jednego czynszu.",
+     "roman": "tak v vy-sso-KO-chtchi yèd-NÈ-go TCHYNN-chou",
+     "fr": "Oui, du montant d'un loyer."
+    },
+    {
+     "speaker": "B",
+     "ko": "Czy mogę mieć kota?",
+     "roman": "tchy MO-guè miètch KO-ta ?",
+     "fr": "Est-ce que je peux avoir un chat ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Tak, nie ma problemu, jeśli będzie pani dbać o mieszkanie.",
+     "roman": "tak gnè ma pro-BLÈ-mou YÈ-chli BÈN-djè PA-ni dbatch o miè-CHKA-gnè",
+     "fr": "Oui, pas de problème, si vous prenez soin de l'appartement."
+    },
+    {
+     "speaker": "B",
+     "ko": "Bardzo mi się podoba. Kiedy mogę się wprowadzić?",
+     "roman": "BAR-dzo mi chè po-DO-ba KIÈ-dy MO-guè chè fpro-VA-djitch ?",
+     "fr": "Il me plaît beaucoup. Quand puis-je emménager ?"
+    },
+    {
+     "speaker": "A",
+     "ko": "Od pierwszego marca.",
+     "roman": "ot pièrf-CHÈ-go MAR-tsa",
+     "fr": "À partir du premier mars."
+    }
+   ]
+  }
+ ]
+}
